@@ -1,0 +1,8 @@
+{
+  "_note": "Hand-written stand-ins for the real problem statements, used only to exercise the walk before tasks.jsonl is available. They name the symbols the upstream PR title names; they are NOT the competition issue texts and must not be used for the paper's numbers.",
+  "httpx_3672": "Rename HTTPParser.complete and the Stream handling in the parser so the sync and async clients agree. The `HTTPParser` in `_parsers.py` exposes `complete` which is used by the connection pool.",
+  "requests_7505": "Add hasattr checks for the remaining protocol isinstance checks. `prepare_body` and `prepare_content_length` in `models.py` still use isinstance against the file-like protocol; add a helper in `_types.py` and use it at those sites.",
+  "fastapi_15030": "Add support for Server Sent Events (SSE). Provide an `EventSourceResponse` and a `ServerSentEvent` type in `fastapi.responses`, integrate it with `routing.py` so a route can return a stream of events, and document it.",
+  "rich_3934": "Live will write a new line even if there was nothing rendered. `Live.stop` in `live.py` should not print a newline when the `LiveRender` has no shape.",
+  "fastapi_15280": "New docs: Vibe Coding. Add a `vibe` method to `FastAPI` in `applications.py` with a tutorial under docs_src."
+}

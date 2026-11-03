@@ -1,0 +1,208 @@
+[1/129] fastapi_11194: gold 1(+0 new) seeds 4 blast r8=0.0 bm25 r8=0.0 kw r8=1.0 (17.69s)
+[2/129] fastapi_11355: gold 1(+0 new) seeds 0 blast r8=0.0 bm25 r8=0.0 kw r8=1.0 (13.93s)
+[3/129] fastapi_12942: gold 1(+0 new) seeds 26 blast r8=0.0 bm25 r8=1.0 kw r8=1.0 (13.09s)
+[4/129] fastapi_13207: gold 1(+0 new) seeds 2 blast r8=1.0 bm25 r8=1.0 kw r8=1.0 (17.57s)
+[5/129] fastapi_13537: gold 1(+0 new) seeds 13 blast r8=1.0 bm25 r8=1.0 kw r8=1.0 (10.82s)
+[6/129] fastapi_13713: gold 2(+0 new) seeds 23 blast r8=0.5 bm25 r8=0.5 kw r8=1.0 (17.24s)
+[7/129] fastapi_13786: gold 9(+2 new) seeds 38 blast r8=0.4444 bm25 r8=0.4444 kw r8=0.3333 (13.7s)
+[8/129] fastapi_13920: gold 1(+0 new) seeds 1 blast r8=0.0 bm25 r8=0.0 kw r8=0.0 (44.87s)
+[9/129] fastapi_14077: gold 3(+0 new) seeds 0 blast r8=0.0 bm25 r8=0.6667 kw r8=0.3333 (32.27s)
+[10/129] fastapi_14099: gold 2(+3 new) seeds 7 blast r8=1.0 bm25 r8=0.0 kw r8=1.0 (15.7s)
+[11/129] fastapi_14186: gold 9(+1 new) seeds 2 blast r8=0.3333 bm25 r8=0.0 kw r8=0.2222 (12.65s)
+[12/129] fastapi_14246: gold 1(+0 new) seeds 2 blast r8=0.0 bm25 r8=0.0 kw r8=1.0 (10.44s)
+[13/129] fastapi_14258: gold 1(+0 new) seeds 2 blast r8=0.0 bm25 r8=1.0 kw r8=1.0 (46.27s)
+[14/129] fastapi_14262: gold 7(+3 new) seeds 40 blast r8=0.4286 bm25 r8=0.4286 kw r8=0.4286 (40.16s)
+[15/129] fastapi_14266: gold 1(+0 new) seeds 3 blast r8=0.0 bm25 r8=0.0 kw r8=0.0 (17.15s)
+[16/129] fastapi_14297: gold 1(+0 new) seeds 39 blast r8=1.0 bm25 r8=0.0 kw r8=1.0 (20.35s)
+[17/129] fastapi_14301: gold 1(+0 new) seeds 11 blast r8=1.0 bm25 r8=1.0 kw r8=1.0 (13.53s)
+[18/129] fastapi_14303: gold 1(+0 new) seeds 36 blast r8=0.0 bm25 r8=1.0 kw r8=1.0 (11.3s)
+[19/129] fastapi_14306: gold 2(+0 new) seeds 40 blast r8=1.0 bm25 r8=1.0 kw r8=0.5 (12.39s)
+[20/129] fastapi_14349: gold 1(+0 new) seeds 1 blast r8=0.0 bm25 r8=1.0 kw r8=1.0 (11.59s)
+[21/129] fastapi_14356: gold 1(+0 new) seeds 40 blast r8=0.0 bm25 r8=0.0 kw r8=1.0 (17.48s)
+[22/129] fastapi_14360: gold 1(+0 new) seeds 23 blast r8=1.0 bm25 r8=1.0 kw r8=1.0 (15.47s)
+[23/129] fastapi_14361: gold 1(+0 new) seeds 1 blast r8=0.0 bm25 r8=1.0 kw r8=1.0 (16.74s)
+[24/129] fastapi_14371: gold 4(+0 new) seeds 1 blast r8=0.25 bm25 r8=0.25 kw r8=0.5 (20.81s)
+[25/129] fastapi_14372: gold 2(+0 new) seeds 8 blast r8=0.5 bm25 r8=0.0 kw r8=0.5 (17.47s)
+[26/129] fastapi_14419: gold 2(+0 new) seeds 1 blast r8=0.5 bm25 r8=0.0 kw r8=1.0 (13.04s)
+[27/129] fastapi_14430: gold 1(+0 new) seeds 0 blast r8=0.0 bm25 r8=0.0 kw r8=1.0 (8.46s)
+[28/129] fastapi_14448: gold 2(+0 new) seeds 18 blast r8=0.0 bm25 r8=0.0 kw r8=1.0 (8.26s)
+[29/129] fastapi_14455: gold 1(+0 new) seeds 6 blast r8=1.0 bm25 r8=0.0 kw r8=1.0 (7.32s)
+[30/129] fastapi_14458: gold 1(+0 new) seeds 15 blast r8=1.0 bm25 r8=1.0 kw r8=1.0 (7.58s)
+[31/129] fastapi_14459: gold 3(+0 new) seeds 13 blast r8=0.6667 bm25 r8=0.0 kw r8=0.6667 (7.56s)
+[32/129] fastapi_14463: gold 1(+0 new) seeds 40 blast r8=0.0 bm25 r8=1.0 kw r8=1.0 (29.7s)
+[33/129] fastapi_14479: gold 1(+0 new) seeds 40 blast r8=1.0 bm25 r8=1.0 kw r8=1.0 (21.46s)
+[34/129] fastapi_14482: gold 1(+0 new) seeds 0 blast r8=0.0 bm25 r8=0.0 kw r8=0.0 (29.36s)
+[35/129] fastapi_14485: gold 1(+0 new) seeds 0 blast r8=0.0 bm25 r8=0.0 kw r8=0.0 (14.78s)
+[36/129] fastapi_14487: gold 1(+0 new) seeds 3 blast r8=0.0 bm25 r8=0.0 kw r8=0.0 (7.95s)
+[37/129] fastapi_14492: gold 1(+0 new) seeds 1 blast r8=0.0 bm25 r8=1.0 kw r8=0.0 (31.97s)
+[38/129] fastapi_14512: gold 1(+0 new) seeds 4 blast r8=1.0 bm25 r8=0.0 kw r8=1.0 (23.87s)
+[39/129] fastapi_14583: gold 2(+0 new) seeds 6 blast r8=0.5 bm25 r8=0.0 kw r8=0.5 (23.64s)
+[40/129] fastapi_14605: gold 7(+0 new) seeds 3 blast r8=0.5714 bm25 r8=0.4286 kw r8=0.8571 (16.37s)
+[41/129] fastapi_14609: gold 20(+0 new) seeds 9 blast r8=0.3 bm25 r8=0.2 kw r8=0.35 (15.98s)
+[42/129] fastapi_14616: gold 1(+0 new) seeds 19 blast r8=0.0 bm25 r8=0.0 kw r8=1.0 (22.79s)
+[43/129] fastapi_14786: gold 1(+0 new) seeds 40 blast r8=1.0 bm25 r8=0.0 kw r8=0.0 (15.0s)
+[44/129] fastapi_14791: gold 1(+0 new) seeds 11 blast r8=1.0 bm25 r8=1.0 kw r8=1.0 (15.3s)
+[45/129] fastapi_14794: gold 1(+0 new) seeds 6 blast r8=1.0 bm25 r8=1.0 kw r8=1.0 (19.56s)
+[46/129] fastapi_14851: gold 1(+0 new) seeds 4 blast r8=1.0 bm25 r8=1.0 kw r8=1.0 (16.27s)
+[47/129] fastapi_14873: gold 1(+0 new) seeds 40 blast r8=1.0 bm25 r8=1.0 kw r8=1.0 (22.67s)
+[48/129] fastapi_14953: gold 2(+2 new) seeds 9 blast r8=0.5 bm25 r8=0.0 kw r8=0.0 (18.3s)
+[49/129] fastapi_14962: gold 3(+0 new) seeds 5 blast r8=0.6667 bm25 r8=0.6667 kw r8=0.6667 (11.83s)
+[50/129] fastapi_14964: gold 1(+0 new) seeds 7 blast r8=1.0 bm25 r8=1.0 kw r8=1.0 (12.67s)
+[51/129] fastapi_14978: gold 2(+1 new) seeds 1 blast r8=0.0 bm25 r8=0.0 kw r8=1.0 (12.84s)
+[52/129] fastapi_14986: gold 2(+0 new) seeds 6 blast r8=0.0 bm25 r8=1.0 kw r8=0.5 (11.52s)
+[53/129] fastapi_15023: gold 1(+0 new) seeds 3 blast r8=0.0 bm25 r8=1.0 kw r8=0.0 (17.25s)
+[54/129] fastapi_15030: gold 3(+6 new) seeds 1 blast r8=0.0 bm25 r8=0.0 kw r8=0.3333 (11.63s)
+[55/129] fastapi_15280: gold 1(+1 new) seeds 0 blast r8=0.0 bm25 r8=0.0 kw r8=0.0 (17.77s)
+[56/129] fastapi_15588: gold 1(+0 new) seeds 5 blast r8=0.0 bm25 r8=1.0 kw r8=0.0 (14.93s)
+[57/129] fastapi_15589: gold 1(+0 new) seeds 4 blast r8=0.0 bm25 r8=0.0 kw r8=1.0 (14.12s)
+[58/129] fastapi_15661: gold 0(+1 new) seeds 2 blast r8= bm25 r8= kw r8= (14.54s)
+[59/129] fastapi_15745: gold 4(+0 new) seeds 26 blast r8=0.75 bm25 r8=0.5 kw r8=0.5 (15.82s)
+[60/129] fastapi_15763: gold 1(+0 new) seeds 4 blast r8=0.0 bm25 r8=1.0 kw r8=1.0 (10.37s)
+[61/129] fastapi_15785: gold 2(+0 new) seeds 1 blast r8=0.0 bm25 r8=0.5 kw r8=0.5 (13.47s)
+[62/129] fastapi_15800: gold 2(+6 new) seeds 3 blast r8=0.5 bm25 r8=1.0 kw r8=1.0 (15.48s)
+[63/129] fastapi_5077: gold 1(+0 new) seeds 40 blast r8=1.0 bm25 r8=1.0 kw r8=1.0 (33.86s)
+[64/129] fastapi_5624: gold 1(+0 new) seeds 2 blast r8=0.0 bm25 r8=0.0 kw r8=1.0 (10.23s)
+[65/129] fastapi_9425: gold 1(+0 new) seeds 9 blast r8=0.0 bm25 r8=0.0 kw r8=1.0 (13.81s)
+[66/129] fastapi_9555: gold 1(+0 new) seeds 40 blast r8=1.0 bm25 r8=0.0 kw r8=1.0 (15.74s)
+[67/129] fastapi_9753: gold 1(+0 new) seeds 5 blast r8=0.0 bm25 r8=0.0 kw r8=0.0 (11.12s)
+[68/129] httpx_3672: gold 7(+0 new) seeds 40 blast r8=0.8571 bm25 r8=0.8571 kw r8=1.0 (1.34s)
+[69/129] requests_6589: gold 1(+0 new) seeds 1 blast r8=1.0 bm25 r8=1.0 kw r8=1.0 (1.21s)
+[70/129] requests_6592: gold 1(+0 new) seeds 1 blast r8=1.0 bm25 r8=1.0 kw r8=1.0 (1.33s)
+[71/129] requests_6629: gold 1(+0 new) seeds 4 blast r8=1.0 bm25 r8=1.0 kw r8=1.0 (1.9s)
+[72/129] requests_6644: gold 1(+0 new) seeds 3 blast r8=1.0 bm25 r8=1.0 kw r8=1.0 (1.6s)
+[73/129] requests_6757: gold 2(+0 new) seeds 0 blast r8=0.0 bm25 r8=1.0 kw r8=0.5 (2.0s)
+[74/129] requests_7205: gold 1(+0 new) seeds 3 blast r8=1.0 bm25 r8=1.0 kw r8=1.0 (2.16s)
+[75/129] requests_7309: gold 1(+0 new) seeds 2 blast r8=1.0 bm25 r8=1.0 kw r8=1.0 (1.0s)
+[76/129] requests_7315: gold 1(+0 new) seeds 9 blast r8=1.0 bm25 r8=1.0 kw r8=1.0 (0.79s)
+[77/129] requests_7328: gold 1(+0 new) seeds 7 blast r8=1.0 bm25 r8=1.0 kw r8=1.0 (0.97s)
+[78/129] requests_7427: gold 1(+0 new) seeds 0 blast r8=0.0 bm25 r8=1.0 kw r8=1.0 (1.6s)
+[79/129] requests_7433: gold 1(+0 new) seeds 8 blast r8=1.0 bm25 r8=1.0 kw r8=1.0 (0.86s)
+[80/129] requests_7502: gold 1(+0 new) seeds 2 blast r8=1.0 bm25 r8=1.0 kw r8=1.0 (2.33s)
+[81/129] requests_7505: gold 2(+0 new) seeds 2 blast r8=1.0 bm25 r8=1.0 kw r8=1.0 (2.01s)
+[82/129] rich_2725: gold 1(+0 new) seeds 3 blast r8=1.0 bm25 r8=1.0 kw r8=1.0 (7.95s)
+[83/129] rich_2943: gold 1(+0 new) seeds 3 blast r8=1.0 bm25 r8=0.0 kw r8=1.0 (6.06s)
+[84/129] rich_3006: gold 1(+0 new) seeds 3 blast r8=1.0 bm25 r8=0.0 kw r8=0.0 (6.13s)
+[85/129] rich_3043: gold 1(+0 new) seeds 2 blast r8=1.0 bm25 r8=1.0 kw r8=0.0 (6.0s)
+[86/129] rich_3052: gold 1(+0 new) seeds 9 blast r8=1.0 bm25 r8=1.0 kw r8=1.0 (4.83s)
+[87/129] rich_3061: gold 1(+0 new) seeds 12 blast r8=1.0 bm25 r8=1.0 kw r8=1.0 (7.18s)
+[88/129] rich_3063: gold 1(+0 new) seeds 0 blast r8=0.0 bm25 r8=0.0 kw r8=1.0 (6.9s)
+[89/129] rich_3064: gold 1(+0 new) seeds 4 blast r8=1.0 bm25 r8=0.0 kw r8=1.0 (6.07s)
+[90/129] rich_3067: gold 1(+0 new) seeds 1 blast r8=0.0 bm25 r8=0.0 kw r8=0.0 (4.96s)
+[91/129] rich_3105: gold 1(+0 new) seeds 0 blast r8=0.0 bm25 r8=0.0 kw r8=0.0 (6.37s)
+[92/129] rich_3130: gold 1(+0 new) seeds 17 blast r8=1.0 bm25 r8=1.0 kw r8=1.0 (4.26s)
+[93/129] rich_3180: gold 2(+0 new) seeds 9 blast r8=0.5 bm25 r8=0.0 kw r8=0.0 (2.71s)
+[94/129] rich_3278: gold 1(+0 new) seeds 6 blast r8=1.0 bm25 r8=1.0 kw r8=0.0 (8.16s)
+[95/129] rich_3296: gold 1(+0 new) seeds 6 blast r8=1.0 bm25 r8=1.0 kw r8=1.0 (5.02s)
+[96/129] rich_3454: gold 1(+0 new) seeds 5 blast r8=1.0 bm25 r8=1.0 kw r8=1.0 (4.84s)
+[97/129] rich_3468: gold 1(+0 new) seeds 0 blast r8=0.0 bm25 r8=0.0 kw r8=1.0 (5.3s)
+[98/129] rich_3469: gold 1(+0 new) seeds 0 blast r8=0.0 bm25 r8=0.0 kw r8=0.0 (4.22s)
+[99/129] rich_3470: gold 1(+0 new) seeds 1 blast r8=1.0 bm25 r8=1.0 kw r8=1.0 (4.88s)
+[100/129] rich_3471: gold 1(+0 new) seeds 1 blast r8=1.0 bm25 r8=0.0 kw r8=1.0 (3.68s)
+[101/129] rich_3472: gold 1(+0 new) seeds 0 blast r8=0.0 bm25 r8=1.0 kw r8=1.0 (4.66s)
+[102/129] rich_3480: gold 1(+0 new) seeds 4 blast r8=1.0 bm25 r8=0.0 kw r8=1.0 (4.18s)
+[103/129] rich_3486: gold 3(+0 new) seeds 5 blast r8=0.3333 bm25 r8=0.6667 kw r8=0.3333 (5.09s)
+[104/129] rich_3506: gold 1(+0 new) seeds 9 blast r8=1.0 bm25 r8=1.0 kw r8=1.0 (5.58s)
+[105/129] rich_3518: gold 1(+0 new) seeds 27 blast r8=1.0 bm25 r8=1.0 kw r8=1.0 (3.41s)
+[106/129] rich_3521: gold 1(+0 new) seeds 4 blast r8=1.0 bm25 r8=1.0 kw r8=1.0 (4.31s)
+[107/129] rich_3535: gold 2(+0 new) seeds 3 blast r8=0.5 bm25 r8=1.0 kw r8=1.0 (4.79s)
+[108/129] rich_3675: gold 2(+0 new) seeds 0 blast r8=0.0 bm25 r8=0.0 kw r8=1.0 (5.93s)
+[109/129] rich_3676: gold 2(+0 new) seeds 0 blast r8=0.0 bm25 r8=0.5 kw r8=0.5 (4.1s)
+[110/129] rich_3718: gold 1(+0 new) seeds 7 blast r8=1.0 bm25 r8=0.0 kw r8=0.0 (6.22s)
+[111/129] rich_3772: gold 1(+0 new) seeds 2 blast r8=1.0 bm25 r8=0.0 kw r8=0.0 (5.08s)
+[112/129] rich_3777: gold 2(+0 new) seeds 6 blast r8=0.5 bm25 r8=1.0 kw r8=0.5 (4.34s)
+[113/129] rich_3782: gold 1(+0 new) seeds 4 blast r8=1.0 bm25 r8=1.0 kw r8=1.0 (5.23s)
+[114/129] rich_3882: gold 1(+0 new) seeds 12 blast r8=1.0 bm25 r8=1.0 kw r8=1.0 (5.43s)
+[115/129] rich_3894: gold 1(+0 new) seeds 13 blast r8=1.0 bm25 r8=1.0 kw r8=0.0 (3.28s)
+[116/129] rich_3905: gold 1(+0 new) seeds 15 blast r8=1.0 bm25 r8=1.0 kw r8=1.0 (7.54s)
+[117/129] rich_3930: gold 3(+23 new) seeds 15 blast r8=0.0 bm25 r8=0.3333 kw r8=0.3333 (4.82s)
+[118/129] rich_3934: gold 2(+0 new) seeds 2 blast r8=0.5 bm25 r8=0.0 kw r8=0.0 (7.06s)
+[119/129] rich_3935: gold 1(+0 new) seeds 4 blast r8=1.0 bm25 r8=0.0 kw r8=0.0 (5.24s)
+[120/129] rich_3938: gold 2(+0 new) seeds 4 blast r8=0.5 bm25 r8=0.0 kw r8=0.5 (5.91s)
+[121/129] rich_3942: gold 2(+0 new) seeds 3 blast r8=1.0 bm25 r8=1.0 kw r8=1.0 (4.35s)
+[122/129] rich_3944: gold 1(+0 new) seeds 0 blast r8=0.0 bm25 r8=0.0 kw r8=0.0 (6.72s)
+[123/129] rich_3953: gold 1(+0 new) seeds 1 blast r8=0.0 bm25 r8=0.0 kw r8=0.0 (6.12s)
+[124/129] rich_4006: gold 1(+0 new) seeds 2 blast r8=1.0 bm25 r8=1.0 kw r8=1.0 (5.34s)
+[125/129] rich_4070: gold 9(+0 new) seeds 40 blast r8=0.5556 bm25 r8=0.3333 kw r8=0.2222 (6.53s)
+[126/129] rich_4075: gold 1(+0 new) seeds 0 blast r8=0.0 bm25 r8=0.0 kw r8=1.0 (5.51s)
+[127/129] rich_4076: gold 1(+0 new) seeds 0 blast r8=0.0 bm25 r8=0.0 kw r8=0.0 (5.15s)
+[128/129] rich_4077: gold 1(+0 new) seeds 3 blast r8=1.0 bm25 r8=0.0 kw r8=0.0 (5.15s)
+[129/129] rich_4079: gold 1(+0 new) seeds 2 blast r8=1.0 bm25 r8=1.0 kw r8=1.0 (5.39s)
+{
+ "n_tasks": 129,
+ "methods": {
+  "keyword": {
+   "recall@3": 0.4129,
+   "recall@3_n": 128,
+   "recall@8": 0.6842,
+   "recall@8_n": 128,
+   "full@8": 0.6016,
+   "full@8_n": 128,
+   "ripple@8": 0.3959,
+   "ripple@8_n": 37
+  },
+  "bm25": {
+   "recall@3": 0.3688,
+   "recall@3_n": 128,
+   "recall@8": 0.5256,
+   "recall@8_n": 128,
+   "full@8": 0.4688,
+   "full@8_n": 128,
+   "ripple@8": 0.3275,
+   "ripple@8_n": 37
+  },
+  "blast": {
+   "recall@3": 0.4369,
+   "recall@3_n": 128,
+   "recall@8": 0.5442,
+   "recall@8_n": 128,
+   "full@8": 0.4531,
+   "full@8_n": 128,
+   "ripple@8": 0.2357,
+   "ripple@8_n": 37
+  },
+  "blast_no_twin": {
+   "recall@3": 0.4369,
+   "recall@3_n": 128,
+   "recall@8": 0.5442,
+   "recall@8_n": 128,
+   "full@8": 0.4531,
+   "full@8_n": 128,
+   "ripple@8": 0.2357,
+   "ripple@8_n": 37
+  },
+  "blast_no_docs": {
+   "recall@3": 0.4378,
+   "recall@3_n": 128,
+   "recall@8": 0.5524,
+   "recall@8_n": 128,
+   "full@8": 0.4609,
+   "full@8_n": 128,
+   "ripple@8": 0.263,
+   "ripple@8_n": 37
+  },
+  "blast_no_calls": {
+   "recall@3": 0.4039,
+   "recall@3_n": 128,
+   "recall@8": 0.5177,
+   "recall@8_n": 128,
+   "full@8": 0.4375,
+   "full@8_n": 128,
+   "ripple@8": 0.2177,
+   "ripple@8_n": 37
+  },
+  "blast_no_async": {
+   "recall@3": 0.4252,
+   "recall@3_n": 128,
+   "recall@8": 0.5803,
+   "recall@8_n": 128,
+   "full@8": 0.4922,
+   "full@8_n": 128,
+   "ripple@8": 0.2205,
+   "ripple@8_n": 37
+  }
+ },
+ "no_seed_tasks": 18,
+ "tasks_with_new_files": 11,
+ "median_build_s": 5.015,
+ "median_walk_s": 0.0054
+}

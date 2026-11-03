@@ -1,0 +1,2352 @@
+[
+  {
+    "instance_id": "fastapi_15661",
+    "repo": "fastapi/fastapi",
+    "base_commit": "ee22a4b8ca46dcce26c8c183afc4992a888d8be2",
+    "gold_files": [
+      "scripts/prepare_release.py"
+    ],
+    "gold_funcs": [],
+    "test_files": [
+      "tests/test_prepare_release.py"
+    ],
+    "patch_lines": 219,
+    "problem_len": 1025
+  },
+  {
+    "instance_id": "fastapi_15588",
+    "repo": "fastapi/fastapi",
+    "base_commit": "cb83b83dcf78eab4ea17d504db5abcda705fbdc4",
+    "gold_files": [
+      "fastapi/sse.py"
+    ],
+    "gold_funcs": [
+      "ServerSentEvent"
+    ],
+    "test_files": [
+      "tests/test_sse.py"
+    ],
+    "patch_lines": 56,
+    "problem_len": 1891
+  },
+  {
+    "instance_id": "fastapi_15589",
+    "repo": "fastapi/fastapi",
+    "base_commit": "22b02e26f9e8c7e32bd8266e2b0ebe8bb3a0db2b",
+    "gold_files": [
+      "fastapi/dependencies/utils.py"
+    ],
+    "gold_funcs": [],
+    "test_files": [
+      "tests/test_query_cookie_header_model_extra_params.py"
+    ],
+    "patch_lines": 13,
+    "problem_len": 1247
+  },
+  {
+    "instance_id": "fastapi_15030",
+    "repo": "fastapi/fastapi",
+    "base_commit": "48d58ae3b6ef4ded5a4794618c00345667256d98",
+    "gold_files": [
+      "docs_src/server_sent_events/tutorial001_py310.py",
+      "docs_src/server_sent_events/tutorial002_py310.py",
+      "docs_src/server_sent_events/tutorial003_py310.py",
+      "docs_src/server_sent_events/tutorial004_py310.py",
+      "docs_src/server_sent_events/tutorial005_py310.py",
+      "fastapi/openapi/utils.py",
+      "fastapi/responses.py",
+      "fastapi/routing.py",
+      "fastapi/sse.py"
+    ],
+    "gold_funcs": [
+      "get_route_handler"
+    ],
+    "test_files": [
+      "tests/test_sse.py",
+      "tests/test_tutorial/test_server_sent_events/test_tutorial001.py",
+      "tests/test_tutorial/test_server_sent_events/test_tutorial002.py",
+      "tests/test_tutorial/test_server_sent_events/test_tutorial003.py",
+      "tests/test_tutorial/test_server_sent_events/test_tutorial004.py",
+      "tests/test_tutorial/test_server_sent_events/test_tutorial005.py"
+    ],
+    "patch_lines": 669,
+    "problem_len": 148
+  },
+  {
+    "instance_id": "fastapi_14962",
+    "repo": "fastapi/fastapi",
+    "base_commit": "1e78a36b7310003f0ff634627d8a7bc53c6ccdee",
+    "gold_files": [
+      "docs_src/custom_response/tutorial010_py310.py",
+      "fastapi/_compat/v2.py",
+      "fastapi/routing.py"
+    ],
+    "gold_funcs": [
+      "__hash__"
+    ],
+    "test_files": [
+      "tests/test_dump_json_fast_path.py",
+      "tests/test_tutorial/test_custom_response/test_tutorial001.py",
+      "tests/test_tutorial/test_custom_response/test_tutorial010.py"
+    ],
+    "patch_lines": 104,
+    "problem_len": 210
+  },
+  {
+    "instance_id": "fastapi_15280",
+    "repo": "fastapi/fastapi",
+    "base_commit": "6ee87478d821171139264cd9cd17cbd2232934ce",
+    "gold_files": [
+      "docs_src/vibe/tutorial001_py310.py",
+      "fastapi/applications.py"
+    ],
+    "gold_funcs": [
+      "websocket_route"
+    ],
+    "test_files": [
+      "tests/test_vibe.py"
+    ],
+    "patch_lines": 91,
+    "problem_len": 64
+  },
+  {
+    "instance_id": "fastapi_14964",
+    "repo": "fastapi/fastapi",
+    "base_commit": "bc06e4296d588f39f38c7ac2fc96d3913c565962",
+    "gold_files": [
+      "fastapi/responses.py"
+    ],
+    "gold_funcs": [
+      "ORJSONResponse",
+      "UJSONResponse",
+      "render"
+    ],
+    "test_files": [
+      "tests/test_deprecated_responses.py",
+      "tests/test_orjson_response_class.py",
+      "tests/test_tutorial/test_custom_response/test_tutorial001.py",
+      "tests/test_tutorial/test_custom_response/test_tutorial001b.py"
+    ],
+    "patch_lines": 85,
+    "problem_len": 370
+  },
+  {
+    "instance_id": "fastapi_15023",
+    "repo": "fastapi/fastapi",
+    "base_commit": "c0836dc1b7f4ba91e9563c8c4ccd0ebe655bc914",
+    "gold_files": [
+      "docs_src/stream_data/tutorial002_py310.py"
+    ],
+    "gold_funcs": [
+      "stream_image_no_async",
+      "stream_image_no_async_no_annotation"
+    ],
+    "test_files": [
+      "tests/test_tutorial/test_stream_data/test_tutorial002.py"
+    ],
+    "patch_lines": 44,
+    "problem_len": 112
+  },
+  {
+    "instance_id": "fastapi_14986",
+    "repo": "fastapi/fastapi",
+    "base_commit": "2f9c914d440e99fe8b62646b51e4d24c5bcd858b",
+    "gold_files": [
+      "fastapi/applications.py",
+      "fastapi/openapi/docs.py"
+    ],
+    "gold_funcs": [
+      "setup"
+    ],
+    "test_files": [
+      "tests/test_openapi_cache_root_path.py",
+      "tests/test_swagger_ui_escape.py"
+    ],
+    "patch_lines": 69,
+    "problem_len": 1000
+  },
+  {
+    "instance_id": "fastapi_14978",
+    "repo": "fastapi/fastapi",
+    "base_commit": "94a1ee749e63591e6e275b726a66e07a25f6c407",
+    "gold_files": [
+      "docs_src/strict_content_type/tutorial001_py310.py",
+      "fastapi/applications.py",
+      "fastapi/routing.py"
+    ],
+    "gold_funcs": [
+      "matches",
+      "route"
+    ],
+    "test_files": [
+      "tests/test_strict_content_type_app_level.py",
+      "tests/test_strict_content_type_nested.py",
+      "tests/test_strict_content_type_router_level.py",
+      "tests/test_tutorial/test_body/test_tutorial001.py",
+      "tests/test_tutorial/test_strict_content_type/test_tutorial001.py"
+    ],
+    "patch_lines": 180,
+    "problem_len": 112
+  },
+  {
+    "instance_id": "requests_7505",
+    "repo": "psf/requests",
+    "base_commit": "6f205ff422bccd5e4c4fc0b64c5f3e7df5181db6",
+    "gold_files": [
+      "src/requests/_types.py",
+      "src/requests/models.py"
+    ],
+    "gold_funcs": [
+      "SupportsItems",
+      "items",
+      "read"
+    ],
+    "test_files": [
+      "tests/test_requests.py"
+    ],
+    "patch_lines": 63,
+    "problem_len": 518
+  },
+  {
+    "instance_id": "requests_7502",
+    "repo": "psf/requests",
+    "base_commit": "661970d171d9c3e12e4c789c4768db647d8c4da0",
+    "gold_files": [
+      "src/requests/models.py"
+    ],
+    "gold_funcs": [],
+    "test_files": [
+      "tests/test_requests.py"
+    ],
+    "patch_lines": 13,
+    "problem_len": 67
+  },
+  {
+    "instance_id": "requests_7433",
+    "repo": "psf/requests",
+    "base_commit": "0b401c76b6e80a4eecf3c690085b2553f6e261ca",
+    "gold_files": [
+      "src/requests/models.py"
+    ],
+    "gold_funcs": [],
+    "test_files": [
+      "tests/test_requests.py"
+    ],
+    "patch_lines": 15,
+    "problem_len": 498
+  },
+  {
+    "instance_id": "requests_7427",
+    "repo": "psf/requests",
+    "base_commit": "b684dcb9bbf3aa557d1238e72062c4a29737dd1c",
+    "gold_files": [
+      "src/requests/utils.py"
+    ],
+    "gold_funcs": [],
+    "test_files": [
+      "tests/test_utils.py"
+    ],
+    "patch_lines": 16,
+    "problem_len": 394
+  },
+  {
+    "instance_id": "requests_7315",
+    "repo": "psf/requests",
+    "base_commit": "6360477c52303c9445b45fa8744b02d05a2f0905",
+    "gold_files": [
+      "src/requests/adapters.py"
+    ],
+    "gold_funcs": [],
+    "test_files": [
+      "tests/test_adapters.py"
+    ],
+    "patch_lines": 11,
+    "problem_len": 694
+  },
+  {
+    "instance_id": "requests_7328",
+    "repo": "psf/requests",
+    "base_commit": "cbce031327be4f1b4b5fd041ff4dcaa8efa2ce53",
+    "gold_files": [
+      "src/requests/sessions.py"
+    ],
+    "gold_funcs": [],
+    "test_files": [
+      "tests/test_requests.py"
+    ],
+    "patch_lines": 13,
+    "problem_len": 580
+  },
+  {
+    "instance_id": "requests_7309",
+    "repo": "psf/requests",
+    "base_commit": "7407309c8a8a73aa2f4337184025d440bbedab7a",
+    "gold_files": [
+      "src/requests/utils.py"
+    ],
+    "gold_funcs": [
+      "_parse_content_type_header"
+    ],
+    "test_files": [
+      "tests/test_utils.py"
+    ],
+    "patch_lines": 35,
+    "problem_len": 406
+  },
+  {
+    "instance_id": "requests_7205",
+    "repo": "psf/requests",
+    "base_commit": "1b40fdd004bfc8ba5301bcf8a6908264e9b6b877",
+    "gold_files": [
+      "src/requests/utils.py"
+    ],
+    "gold_funcs": [],
+    "test_files": [
+      "tests/test_utils.py"
+    ],
+    "patch_lines": 11,
+    "problem_len": 609
+  },
+  {
+    "instance_id": "rich_4070",
+    "repo": "Textualize/rich",
+    "base_commit": "fc41075a3206d2a5fd846c6f41c4d2becab814fa",
+    "gold_files": [
+      "rich/_emoji_replace.py",
+      "rich/console.py",
+      "rich/emoji.py",
+      "rich/logging.py",
+      "rich/protocol.py",
+      "rich/repr.py",
+      "rich/segment.py",
+      "rich/syntax.py",
+      "rich/theme.py"
+    ],
+    "gold_funcs": [
+      "ControlType",
+      "Emoji",
+      "RichHandler",
+      "__init__",
+      "_caller_frame_info",
+      "auto_rich_repr",
+      "log"
+    ],
+    "test_files": [
+      "tests/test_console.py",
+      "tests/test_syntax.py"
+    ],
+    "patch_lines": 402,
+    "problem_len": 3096
+  },
+  {
+    "instance_id": "rich_4077",
+    "repo": "Textualize/rich",
+    "base_commit": "58ac15120fe254886c10d6253667733c83604cb4",
+    "gold_files": [
+      "rich/file_proxy.py"
+    ],
+    "gold_funcs": [
+      "fileno"
+    ],
+    "test_files": [
+      "tests/test_file_proxy.py"
+    ],
+    "patch_lines": 9,
+    "problem_len": 66
+  },
+  {
+    "instance_id": "rich_4079",
+    "repo": "Textualize/rich",
+    "base_commit": "19c67b9a3479841e9133bea94607c89ee931d3fc",
+    "gold_files": [
+      "rich/markdown.py"
+    ],
+    "gold_funcs": [
+      "ListElement",
+      "on_text"
+    ],
+    "test_files": [
+      "tests/test_markdown.py"
+    ],
+    "patch_lines": 16,
+    "problem_len": 71
+  },
+  {
+    "instance_id": "rich_4076",
+    "repo": "Textualize/rich",
+    "base_commit": "9cb198944f8184df92217efc8b20d3fffa4b4fa0",
+    "gold_files": [
+      "rich/ansi.py"
+    ],
+    "gold_funcs": [
+      "decode_line"
+    ],
+    "test_files": [
+      "tests/test_ansi.py"
+    ],
+    "patch_lines": 19,
+    "problem_len": 71
+  },
+  {
+    "instance_id": "rich_4075",
+    "repo": "Textualize/rich",
+    "base_commit": "1fc7cb210ae52eb099df39818ddb9569e5b14c7b",
+    "gold_files": [
+      "rich/console.py"
+    ],
+    "gold_funcs": [],
+    "test_files": [
+      "tests/test_console.py"
+    ],
+    "patch_lines": 45,
+    "problem_len": 101
+  },
+  {
+    "instance_id": "rich_4006",
+    "repo": "Textualize/rich",
+    "base_commit": "27701029082052c6541031b6f139097230253900",
+    "gold_files": [
+      "rich/cells.py"
+    ],
+    "gold_funcs": [
+      "split_graphemes"
+    ],
+    "test_files": [
+      "tests/test_cells.py"
+    ],
+    "patch_lines": 83,
+    "problem_len": 96
+  },
+  {
+    "instance_id": "fastapi_14258",
+    "repo": "fastapi/fastapi",
+    "base_commit": "e94028ab60d18080810910352bc9129e8046c92d",
+    "gold_files": [
+      "fastapi/routing.py"
+    ],
+    "gold_funcs": [],
+    "test_files": [
+      "tests/test_router_circular_import.py"
+    ],
+    "patch_lines": 13,
+    "problem_len": 418
+  },
+  {
+    "instance_id": "fastapi_14851",
+    "repo": "fastapi/fastapi",
+    "base_commit": "8e50c55fd90c4433ddc9096ff439da9498a8314a",
+    "gold_files": [
+      "fastapi/routing.py"
+    ],
+    "gold_funcs": [
+      "_merge_lifespan_context"
+    ],
+    "test_files": [
+      "tests/test_router_events.py"
+    ],
+    "patch_lines": 213,
+    "problem_len": 464
+  },
+  {
+    "instance_id": "fastapi_14873",
+    "repo": "fastapi/fastapi",
+    "base_commit": "cd31576d5704b6aef1bdadc43770238cd88aad2b",
+    "gold_files": [
+      "fastapi/routing.py"
+    ],
+    "gold_funcs": [],
+    "test_files": [
+      "tests/test_router_events.py"
+    ],
+    "patch_lines": 37,
+    "problem_len": 674
+  },
+  {
+    "instance_id": "fastapi_13920",
+    "repo": "fastapi/fastapi",
+    "base_commit": "0dd42b746e17d33a74ea267a62eace9ccdccf345",
+    "gold_files": [
+      "fastapi/dependencies/utils.py"
+    ],
+    "gold_funcs": [],
+    "test_files": [
+      "tests/test_dependency_pep695.py"
+    ],
+    "patch_lines": 20,
+    "problem_len": 225
+  },
+  {
+    "instance_id": "fastapi_14794",
+    "repo": "fastapi/fastapi",
+    "base_commit": "464c359bb03f7ba72330198cc9f44df36194837d",
+    "gold_files": [
+      "fastapi/dependencies/utils.py"
+    ],
+    "gold_funcs": [],
+    "test_files": [
+      "tests/test_response_dependency.py"
+    ],
+    "patch_lines": 21,
+    "problem_len": 816
+  },
+  {
+    "instance_id": "fastapi_14786",
+    "repo": "fastapi/fastapi",
+    "base_commit": "eacbce24c9d299c6a28110d9fc8ac50f53cddb08",
+    "gold_files": [
+      "fastapi/security/utils.py"
+    ],
+    "gold_funcs": [],
+    "test_files": [
+      "tests/test_security_http_base.py",
+      "tests/test_security_oauth2_authorization_code_bearer.py"
+    ],
+    "patch_lines": 8,
+    "problem_len": 2303
+  },
+  {
+    "instance_id": "fastapi_14492",
+    "repo": "fastapi/fastapi",
+    "base_commit": "a456e92a21d5b94a67d6d0fd070218df09444443",
+    "gold_files": [
+      "docs_src/metadata/tutorial001_1_py39.py"
+    ],
+    "gold_funcs": [],
+    "test_files": [
+      "tests/test_tutorial/test_metadata/test_tutorial001_1.py"
+    ],
+    "patch_lines": 11,
+    "problem_len": 159
+  },
+  {
+    "instance_id": "fastapi_14479",
+    "repo": "fastapi/fastapi",
+    "base_commit": "2b212ddd7604891d42e2ffbafe764c334230bdb7",
+    "gold_files": [
+      "fastapi/dependencies/utils.py"
+    ],
+    "gold_funcs": [],
+    "test_files": [
+      "tests/test_invalid_sequence_param.py"
+    ],
+    "patch_lines": 11,
+    "problem_len": 2455
+  },
+  {
+    "instance_id": "fastapi_14463",
+    "repo": "fastapi/fastapi",
+    "base_commit": "f2687dc1bb01f4cb62eee90e656b61c38c2aaf6a",
+    "gold_files": [
+      "fastapi/openapi/utils.py"
+    ],
+    "gold_funcs": [],
+    "test_files": [
+      "tests/test_additional_responses_union_duplicate_anyof.py"
+    ],
+    "patch_lines": 16,
+    "problem_len": 10095
+  },
+  {
+    "instance_id": "fastapi_12942",
+    "repo": "fastapi/fastapi",
+    "base_commit": "27c0f7e75fc0ce26ca75295d455eb36f0ca033d3",
+    "gold_files": [
+      "fastapi/_compat.py"
+    ],
+    "gold_funcs": [],
+    "test_files": [
+      "tests/test_union_body_discriminator.py"
+    ],
+    "patch_lines": 12,
+    "problem_len": 1392
+  },
+  {
+    "instance_id": "fastapi_14099",
+    "repo": "fastapi/fastapi",
+    "base_commit": "861b22c40897a03d2d7e5926923d962121ed5e2e",
+    "gold_files": [
+      "docs_src/dependencies/tutorial013_an_py310.py",
+      "docs_src/dependencies/tutorial014_an_py310.py",
+      "fastapi/applications.py",
+      "fastapi/middleware/asyncexitstack.py",
+      "fastapi/routing.py"
+    ],
+    "gold_funcs": [
+      "_prepare_response_content",
+      "openapi"
+    ],
+    "test_files": [
+      "tests/test_dependency_after_yield_raise.py",
+      "tests/test_dependency_after_yield_streaming.py",
+      "tests/test_dependency_after_yield_websockets.py",
+      "tests/test_dependency_contextmanager.py",
+      "tests/test_route_scope.py",
+      "tests/test_tutorial/test_dependencies/test_tutorial008c.py"
+    ],
+    "patch_lines": 568,
+    "problem_len": 644
+  },
+  {
+    "instance_id": "fastapi_14609",
+    "repo": "fastapi/fastapi",
+    "base_commit": "1b3bea8b6be2220cc1544653ea785d2134fcb35b",
+    "gold_files": [
+      "docs_src/request_form_models/tutorial002_pv1_an_py39.py",
+      "docs_src/request_form_models/tutorial002_pv1_py39.py",
+      "fastapi/_compat/__init__.py",
+      "fastapi/_compat/main.py",
+      "fastapi/_compat/may_v1.py",
+      "fastapi/_compat/model_field.py",
+      "fastapi/_compat/shared.py",
+      "fastapi/_compat/v1.py",
+      "fastapi/_compat/v2.py",
+      "fastapi/datastructures.py",
+      "fastapi/dependencies/utils.py",
+      "fastapi/encoders.py",
+      "fastapi/exceptions.py",
+      "fastapi/openapi/models.py",
+      "fastapi/openapi/utils.py",
+      "fastapi/param_functions.py",
+      "fastapi/params.py",
+      "fastapi/routing.py",
+      "fastapi/temp_pydantic_v1_params.py",
+      "fastapi/utils.py"
+    ],
+    "gold_funcs": [
+      "FastAPIDeprecationWarning",
+      "__get_pydantic_core_schema__",
+      "__get_pydantic_json_schema__",
+      "_annotation_is_complex",
+      "_has_computed_fields",
+      "_merge_lifespan_context",
+      "annotation_is_pydantic_v1",
+      "generate_operation_id_for_path",
+      "get_flat_models_from_model",
+      "get_model_name_map"
+    ],
+    "test_files": [
+      "tests/test_compat.py",
+      "tests/test_compat_params_v1.py",
+      "tests/test_datetime_custom_encoder.py",
+      "tests/test_filter_pydantic_sub_model/app_pv1.py",
+      "tests/test_filter_pydantic_sub_model/test_filter_pydantic_sub_model_pv1.py",
+      "tests/test_get_model_definitions_formfeed_escape.py",
+      "tests/test_inherited_custom_class.py",
+      "tests/test_jsonable_encoder.py"
+    ],
+    "patch_lines": 2814,
+    "problem_len": 144
+  },
+  {
+    "instance_id": "fastapi_14372",
+    "repo": "fastapi/fastapi",
+    "base_commit": "566e3157a5517784c741dbf36e39687af326fe90",
+    "gold_files": [
+      "fastapi/dependencies/utils.py",
+      "fastapi/params.py"
+    ],
+    "gold_funcs": [
+      "Depends",
+      "Security"
+    ],
+    "test_files": [
+      "tests/test_depends_hashable.py"
+    ],
+    "patch_lines": 34,
+    "problem_len": 1160
+  },
+  {
+    "instance_id": "fastapi_14349",
+    "repo": "fastapi/fastapi",
+    "base_commit": "eaf611f9ee56de4f16c837d4f487a4b9fca507c4",
+    "gold_files": [
+      "fastapi/_compat/v2.py"
+    ],
+    "gold_funcs": [],
+    "test_files": [
+      "tests/test_schema_ref_pydantic_v2.py"
+    ],
+    "patch_lines": 21,
+    "problem_len": 169
+  },
+  {
+    "instance_id": "fastapi_14512",
+    "repo": "fastapi/fastapi",
+    "base_commit": "1fcec88ad2df4541b6a81c4786c4d039dc745e1e",
+    "gold_files": [
+      "fastapi/_compat/v2.py"
+    ],
+    "gold_funcs": [
+      "BaseConfig"
+    ],
+    "test_files": [
+      "tests/test_union_body_discriminator_annotated.py"
+    ],
+    "patch_lines": 76,
+    "problem_len": 289
+  },
+  {
+    "instance_id": "fastapi_14487",
+    "repo": "fastapi/fastapi",
+    "base_commit": "4a98a66778987648d2195155c9cbe0824d67b02a",
+    "gold_files": [
+      "docs_src/handling_errors/tutorial004.py"
+    ],
+    "gold_funcs": [],
+    "test_files": [
+      "tests/test_tutorial/test_handling_errors/test_tutorial004.py"
+    ],
+    "patch_lines": 16,
+    "problem_len": 204
+  },
+  {
+    "instance_id": "fastapi_11355",
+    "repo": "fastapi/fastapi",
+    "base_commit": "811fa898752e7f5697733a2958ff79ad8dfb5276",
+    "gold_files": [
+      "fastapi/dependencies/utils.py"
+    ],
+    "gold_funcs": [
+      "get_typed_return_annotation",
+      "get_typed_signature"
+    ],
+    "test_files": [
+      "tests/test_stringified_annotations_simple.py"
+    ],
+    "patch_lines": 33,
+    "problem_len": 299
+  },
+  {
+    "instance_id": "fastapi_14485",
+    "repo": "fastapi/fastapi",
+    "base_commit": "60699f306b67dc1f4918ebea17f04d7a48cda645",
+    "gold_files": [
+      "fastapi/dependencies/utils.py"
+    ],
+    "gold_funcs": [
+      "get_typed_return_annotation"
+    ],
+    "test_files": [
+      "tests/test_stringified_annotation_dependency.py"
+    ],
+    "patch_lines": 38,
+    "problem_len": 317
+  },
+  {
+    "instance_id": "fastapi_14482",
+    "repo": "fastapi/fastapi",
+    "base_commit": "71a17b5932e38bcf798fcd05c5bb384e6d4db5bf",
+    "gold_files": [
+      "fastapi/_compat/v2.py"
+    ],
+    "gold_funcs": [
+      "alias",
+      "get_default",
+      "get_model_fields"
+    ],
+    "test_files": [
+      "tests/test_arbitrary_types.py"
+    ],
+    "patch_lines": 70,
+    "problem_len": 266
+  },
+  {
+    "instance_id": "fastapi_14306",
+    "repo": "fastapi/fastapi",
+    "base_commit": "08b09e5236e315b6f10265ed229f130d4befb4ea",
+    "gold_files": [
+      "fastapi/exceptions.py",
+      "fastapi/routing.py"
+    ],
+    "gold_funcs": [
+      "HTTPException",
+      "RequestValidationError",
+      "ResponseValidationError",
+      "ValidationException",
+      "WebSocketRequestValidationError",
+      "errors"
+    ],
+    "test_files": [
+      "tests/test_validation_error_context.py"
+    ],
+    "patch_lines": 242,
+    "problem_len": 2791
+  },
+  {
+    "instance_id": "fastapi_14458",
+    "repo": "fastapi/fastapi",
+    "base_commit": "516169428d2fa189d34318ebc469a082c49c1189",
+    "gold_files": [
+      "fastapi/dependencies/models.py"
+    ],
+    "gold_funcs": [],
+    "test_files": [
+      "tests/test_dependency_class.py"
+    ],
+    "patch_lines": 37,
+    "problem_len": 591
+  },
+  {
+    "instance_id": "fastapi_14459",
+    "repo": "fastapi/fastapi",
+    "base_commit": "eb1d50479ba0ac873e4ffa08a824b1d822ca3a17",
+    "gold_files": [
+      "fastapi/dependencies/models.py",
+      "fastapi/dependencies/utils.py",
+      "fastapi/openapi/utils.py"
+    ],
+    "gold_funcs": [
+      "Dependant",
+      "is_gen_callable"
+    ],
+    "test_files": [
+      "tests/test_security_oauth2_authorization_code_bearer_scopes_openapi.py",
+      "tests/test_security_oauth2_authorization_code_bearer_scopes_openapi_simple.py"
+    ],
+    "patch_lines": 172,
+    "problem_len": 815
+  },
+  {
+    "instance_id": "fastapi_14448",
+    "repo": "fastapi/fastapi",
+    "base_commit": "c57ac7bdf3613798c94caceff562a41fa16d4a2d",
+    "gold_files": [
+      "fastapi/dependencies/models.py",
+      "fastapi/dependencies/utils.py"
+    ],
+    "gold_funcs": [
+      "SecurityRequirement",
+      "computed_scope",
+      "is_async_gen_callable",
+      "is_coroutine_callable",
+      "is_gen_callable"
+    ],
+    "test_files": [
+      "tests/test_dependency_wrapped.py"
+    ],
+    "patch_lines": 142,
+    "problem_len": 1226
+  },
+  {
+    "instance_id": "fastapi_14455",
+    "repo": "fastapi/fastapi",
+    "base_commit": "603df6e36f59cc4a3e189f506b8f36d1e816c3ac",
+    "gold_files": [
+      "fastapi/openapi/utils.py"
+    ],
+    "gold_funcs": [],
+    "test_files": [
+      "tests/test_security_oauth2_authorization_code_bearer_scopes_openapi.py"
+    ],
+    "patch_lines": 29,
+    "problem_len": 283
+  },
+  {
+    "instance_id": "fastapi_9753",
+    "repo": "fastapi/fastapi",
+    "base_commit": "aee8e78078e8a7f2736d3cab7a1cb7197356951c",
+    "gold_files": [
+      "fastapi/dependencies/models.py"
+    ],
+    "gold_funcs": [
+      "_unwrapped_call",
+      "is_gen_callable"
+    ],
+    "test_files": [
+      "tests/test_dependency_partial.py"
+    ],
+    "patch_lines": 23,
+    "problem_len": 689
+  },
+  {
+    "instance_id": "fastapi_14430",
+    "repo": "fastapi/fastapi",
+    "base_commit": "cff2236dacb7aedcaf2d2de0873cfbc9bb2b897a",
+    "gold_files": [
+      "fastapi/_compat/v2.py"
+    ],
+    "gold_funcs": [
+      "serialize_sequence_value"
+    ],
+    "test_files": [
+      "tests/test_compat.py"
+    ],
+    "patch_lines": 20,
+    "problem_len": 335
+  },
+  {
+    "instance_id": "fastapi_5077",
+    "repo": "fastapi/fastapi",
+    "base_commit": "930b27e5fa32ce150ddcea61f0c913435ae71c83",
+    "gold_files": [
+      "fastapi/dependencies/utils.py"
+    ],
+    "gold_funcs": [
+      "get_typed_return_annotation",
+      "get_typed_signature"
+    ],
+    "test_files": [
+      "tests/forward_reference_type.py",
+      "tests/test_wrapped_method_forward_reference.py"
+    ],
+    "patch_lines": 27,
+    "problem_len": 2679
+  },
+  {
+    "instance_id": "fastapi_9555",
+    "repo": "fastapi/fastapi",
+    "base_commit": "4976568fc7cb7501729d8f84d946cde1e91299cd",
+    "gold_files": [
+      "fastapi/dependencies/models.py"
+    ],
+    "gold_funcs": [
+      "is_async_gen_callable",
+      "is_coroutine_callable",
+      "is_gen_callable"
+    ],
+    "test_files": [
+      "tests/test_dependency_wrapped.py"
+    ],
+    "patch_lines": 44,
+    "problem_len": 2934
+  },
+  {
+    "instance_id": "fastapi_14361",
+    "repo": "fastapi/fastapi",
+    "base_commit": "5265c4f5cb4d8fb4fb5015bccf1a6de8f3fc6044",
+    "gold_files": [
+      "fastapi/_compat/v2.py"
+    ],
+    "gold_funcs": [],
+    "test_files": [
+      "tests/test_schema_compat_pydantic_v2.py"
+    ],
+    "patch_lines": 11,
+    "problem_len": 96
+  },
+  {
+    "instance_id": "fastapi_13207",
+    "repo": "fastapi/fastapi",
+    "base_commit": "5126e099bdda51f261fd5a101b5f914991d31897",
+    "gold_files": [
+      "fastapi/_compat/v2.py"
+    ],
+    "gold_funcs": [],
+    "test_files": [
+      "tests/test_computed_fields.py"
+    ],
+    "patch_lines": 33,
+    "problem_len": 354
+  },
+  {
+    "instance_id": "fastapi_14360",
+    "repo": "fastapi/fastapi",
+    "base_commit": "eead41bf4cf8587b4d86091dd3eabbb85796e717",
+    "gold_files": [
+      "fastapi/dependencies/utils.py"
+    ],
+    "gold_funcs": [],
+    "test_files": [
+      "tests/test_request_param_model_by_alias.py"
+    ],
+    "patch_lines": 13,
+    "problem_len": 753
+  },
+  {
+    "instance_id": "fastapi_14356",
+    "repo": "fastapi/fastapi",
+    "base_commit": "6cf40df24d1d199fd25d034fc87fcae284fc23a2",
+    "gold_files": [
+      "fastapi/dependencies/utils.py"
+    ],
+    "gold_funcs": [],
+    "test_files": [
+      "tests/test_query_cookie_header_model_extra_params.py",
+      "tests/test_tutorial/test_header_param_models/test_tutorial003.py"
+    ],
+    "patch_lines": 21,
+    "problem_len": 1481
+  },
+  {
+    "instance_id": "fastapi_5624",
+    "repo": "fastapi/fastapi",
+    "base_commit": "c6487ed632056e450d844846a1b63be551a3cbc6",
+    "gold_files": [
+      "fastapi/dependencies/utils.py"
+    ],
+    "gold_funcs": [],
+    "test_files": [
+      "tests/test_security_scopes_dont_propagate.py"
+    ],
+    "patch_lines": 13,
+    "problem_len": 63
+  },
+  {
+    "instance_id": "fastapi_14419",
+    "repo": "fastapi/fastapi",
+    "base_commit": "63d7a2b9978258d13dfc22664e60fc2110d30e20",
+    "gold_files": [
+      "fastapi/dependencies/models.py",
+      "fastapi/dependencies/utils.py"
+    ],
+    "gold_funcs": [
+      "cache_key",
+      "is_gen_callable"
+    ],
+    "test_files": [
+      "tests/test_security_scopes.py",
+      "tests/test_security_scopes_sub_dependency.py"
+    ],
+    "patch_lines": 152,
+    "problem_len": 689
+  },
+  {
+    "instance_id": "fastapi_14301",
+    "repo": "fastapi/fastapi",
+    "base_commit": "972a967d5d3fa24d450637c36c6b7ad1f1d8c1b6",
+    "gold_files": [
+      "fastapi/dependencies/utils.py"
+    ],
+    "gold_funcs": [],
+    "test_files": [
+      "tests/test_dependency_yield_scope.py"
+    ],
+    "patch_lines": 14,
+    "problem_len": 739
+  },
+  {
+    "instance_id": "fastapi_14262",
+    "repo": "fastapi/fastapi",
+    "base_commit": "425a4c5bb1d1a8e00007e82e5188fc4d30585767",
+    "gold_files": [
+      "docs_src/dependencies/tutorial008e.py",
+      "docs_src/dependencies/tutorial008e_an.py",
+      "docs_src/dependencies/tutorial008e_an_py39.py",
+      "fastapi/dependencies/models.py",
+      "fastapi/dependencies/utils.py",
+      "fastapi/exceptions.py",
+      "fastapi/param_functions.py",
+      "fastapi/params.py",
+      "fastapi/routing.py",
+      "fastapi/types.py"
+    ],
+    "gold_funcs": [
+      "Depends",
+      "Security",
+      "ValidationException",
+      "__init__",
+      "get_flat_dependant"
+    ],
+    "test_files": [
+      "tests/test_dependency_yield_scope.py",
+      "tests/test_dependency_yield_scope_websockets.py",
+      "tests/test_tutorial/test_dependencies/test_tutorial008e.py"
+    ],
+    "patch_lines": 503,
+    "problem_len": 2437
+  },
+  {
+    "instance_id": "fastapi_14266",
+    "repo": "fastapi/fastapi",
+    "base_commit": "2cf04ee30db9df2db04a5b1e0d2c625dfbf1a211",
+    "gold_files": [
+      "fastapi/dependencies/utils.py"
+    ],
+    "gold_funcs": [],
+    "test_files": [
+      "tests/test_top_level_security_scheme_in_openapi.py"
+    ],
+    "patch_lines": 34,
+    "problem_len": 247
+  },
+  {
+    "instance_id": "fastapi_14246",
+    "repo": "fastapi/fastapi",
+    "base_commit": "7132a690461c2367f22556eb87c2b5eb7d9cfb45",
+    "gold_files": [
+      "fastapi/_compat/v2.py"
+    ],
+    "gold_funcs": [],
+    "test_files": [
+      "tests/test_no_schema_split.py",
+      "tests/test_pydantic_v1_v2_multifile/test_multifile.py"
+    ],
+    "patch_lines": 38,
+    "problem_len": 273
+  },
+  {
+    "instance_id": "fastapi_14186",
+    "repo": "fastapi/fastapi",
+    "base_commit": "6e49dc029541aaa896fa63c47647ccd3f066df67",
+    "gold_files": [
+      "fastapi/_compat/__init__.py",
+      "fastapi/_compat/main.py",
+      "fastapi/_compat/may_v1.py",
+      "fastapi/_compat/shared.py",
+      "fastapi/_compat/v1.py",
+      "fastapi/_compat/v2.py",
+      "fastapi/dependencies/utils.py",
+      "fastapi/encoders.py",
+      "fastapi/temp_pydantic_v1_params.py",
+      "fastapi/utils.py"
+    ],
+    "gold_funcs": [
+      "_annotation_is_complex",
+      "_get_model_config",
+      "_is_error_wrapper",
+      "_is_model_class",
+      "_is_model_field",
+      "_is_undefined",
+      "_model_dump",
+      "_model_rebuild",
+      "annotation_is_pydantic_v1",
+      "copy_field_info",
+      "create_body_model",
+      "get_annotation_from_field_info",
+      "get_cached_model_fields",
+      "get_compat_model_name_map",
+      "get_schema_from_model_field",
+      "is_bytes_field",
+      "is_bytes_sequence_field",
+      "is_scalar_field",
+      "is_scalar_sequence_field",
+      "is_sequence_field",
+      "serialize_sequence_value"
+    ],
+    "test_files": [
+      "tests/test_compat.py",
+      "tests/test_get_model_definitions_formfeed_escape.py",
+      "tests/test_response_model_as_return_annotation.py"
+    ],
+    "patch_lines": 775,
+    "problem_len": 1009
+  },
+  {
+    "instance_id": "fastapi_9425",
+    "repo": "fastapi/fastapi",
+    "base_commit": "0bdc3ca3732e3742e094bea2b320e9774659ac38",
+    "gold_files": [
+      "fastapi/dependencies/utils.py"
+    ],
+    "gold_funcs": [],
+    "test_files": [
+      "tests/test_return_none_stringified_annotations.py"
+    ],
+    "patch_lines": 11,
+    "problem_len": 235
+  },
+  {
+    "instance_id": "fastapi_13713",
+    "repo": "fastapi/fastapi",
+    "base_commit": "5c1f87c56387a96dbdddb2b1c4ec9ba48dcebc4e",
+    "gold_files": [
+      "fastapi/applications.py",
+      "fastapi/openapi/utils.py"
+    ],
+    "gold_funcs": [],
+    "test_files": [
+      "tests/main.py",
+      "tests/test_application.py"
+    ],
+    "patch_lines": 68,
+    "problem_len": 756
+  },
+  {
+    "instance_id": "fastapi_14077",
+    "repo": "fastapi/fastapi",
+    "base_commit": "16d75d90eb96976a57b94cc24e4018859cd54c4d",
+    "gold_files": [
+      "docs_src/handling_errors/tutorial005.py",
+      "fastapi/exception_handlers.py",
+      "fastapi/openapi/utils.py"
+    ],
+    "gold_funcs": [],
+    "test_files": [
+      "tests/test_enforce_once_required_parameter.py"
+    ],
+    "patch_lines": 56,
+    "problem_len": 677
+  },
+  {
+    "instance_id": "rich_3718",
+    "repo": "Textualize/rich",
+    "base_commit": "7d36119f8378b36129502c3281a7faffef837e02",
+    "gold_files": [
+      "rich/panel.py"
+    ],
+    "gold_funcs": [],
+    "test_files": [
+      "tests/test_panel.py"
+    ],
+    "patch_lines": 30,
+    "problem_len": 749
+  },
+  {
+    "instance_id": "rich_3934",
+    "repo": "Textualize/rich",
+    "base_commit": "6764b24739b580c0c32ff5ef0b971ed4cfcf4f75",
+    "gold_files": [
+      "rich/live.py",
+      "rich/live_render.py"
+    ],
+    "gold_funcs": [
+      "set_renderable"
+    ],
+    "test_files": [
+      "tests/test_live.py"
+    ],
+    "patch_lines": 42,
+    "problem_len": 64
+  },
+  {
+    "instance_id": "rich_3953",
+    "repo": "Textualize/rich",
+    "base_commit": "1d402e0c59f8765e420a5a4440eb2fca7465d1ae",
+    "gold_files": [
+      "rich/cells.py"
+    ],
+    "gold_funcs": [],
+    "test_files": [
+      "tests/test_cells.py"
+    ],
+    "patch_lines": 62,
+    "problem_len": 130
+  },
+  {
+    "instance_id": "rich_3944",
+    "repo": "Textualize/rich",
+    "base_commit": "36fe3f7ca9becca4777861d5e6e625f5a4a37545",
+    "gold_files": [
+      "rich/cells.py"
+    ],
+    "gold_funcs": [],
+    "test_files": [
+      "tests/test_cells.py"
+    ],
+    "patch_lines": 11,
+    "problem_len": 63
+  },
+  {
+    "instance_id": "rich_3942",
+    "repo": "Textualize/rich",
+    "base_commit": "c595fa95068dd2c5095d25446b2f0571bc0b3995",
+    "gold_files": [
+      "rich/default_styles.py",
+      "rich/markdown.py"
+    ],
+    "gold_funcs": [
+      "CodeBlock",
+      "Heading",
+      "TableElement",
+      "__rich_console__",
+      "create"
+    ],
+    "test_files": [
+      "tests/_card_render.py",
+      "tests/test_markdown.py",
+      "tests/test_markdown_no_hyperlinks.py"
+    ],
+    "patch_lines": 134,
+    "problem_len": 54
+  },
+  {
+    "instance_id": "rich_3938",
+    "repo": "Textualize/rich",
+    "base_commit": "05ff970926cbd0b5d0acb6fc18cdbd1fc971e582",
+    "gold_files": [
+      "rich/console.py",
+      "rich/segment.py"
+    ],
+    "gold_funcs": [
+      "split_and_crop_lines"
+    ],
+    "test_files": [
+      "tests/test_segment.py",
+      "tests/test_text.py"
+    ],
+    "patch_lines": 64,
+    "problem_len": 89
+  },
+  {
+    "instance_id": "rich_3882",
+    "repo": "Textualize/rich",
+    "base_commit": "4d6d631a3d2deddf8405522d4b8c976a6d35726c",
+    "gold_files": [
+      "rich/prompt.py"
+    ],
+    "gold_funcs": [
+      "pre_prompt"
+    ],
+    "test_files": [
+      "tests/test_prompt.py"
+    ],
+    "patch_lines": 11,
+    "problem_len": 652
+  },
+  {
+    "instance_id": "rich_3894",
+    "repo": "Textualize/rich",
+    "base_commit": "4d6d631a3d2deddf8405522d4b8c976a6d35726c",
+    "gold_files": [
+      "rich/_inspect.py"
+    ],
+    "gold_funcs": [],
+    "test_files": [
+      "tests/test_inspect.py"
+    ],
+    "patch_lines": 13,
+    "problem_len": 1974
+  },
+  {
+    "instance_id": "rich_3935",
+    "repo": "Textualize/rich",
+    "base_commit": "fe55a131c2780fa856464ad04d7d6dc8a1079b72",
+    "gold_files": [
+      "rich/table.py"
+    ],
+    "gold_funcs": [
+      "_get_padding_width",
+      "_measure_column"
+    ],
+    "test_files": [
+      "tests/test_columns.py",
+      "tests/test_table.py"
+    ],
+    "patch_lines": 54,
+    "problem_len": 75
+  },
+  {
+    "instance_id": "rich_3905",
+    "repo": "Textualize/rich",
+    "base_commit": "96dd4b60e3a7c647c43a85ad375afa690b3bb85b",
+    "gold_files": [
+      "rich/progress.py"
+    ],
+    "gold_funcs": [
+      "__enter__",
+      "stop"
+    ],
+    "test_files": [
+      "tests/test_progress.py"
+    ],
+    "patch_lines": 16,
+    "problem_len": 1672
+  },
+  {
+    "instance_id": "rich_3930",
+    "repo": "Textualize/rich",
+    "base_commit": "53757bc234cf18977cade41a5b64f3abaccb0b85",
+    "gold_files": [
+      "rich/__main__.py",
+      "rich/_cell_widths.py",
+      "rich/_unicode_data/__init__.py",
+      "rich/_unicode_data/_versions.py",
+      "rich/_unicode_data/unicode10-0-0.py",
+      "rich/_unicode_data/unicode11-0-0.py",
+      "rich/_unicode_data/unicode12-0-0.py",
+      "rich/_unicode_data/unicode12-1-0.py",
+      "rich/_unicode_data/unicode13-0-0.py",
+      "rich/_unicode_data/unicode14-0-0.py",
+      "rich/_unicode_data/unicode15-0-0.py",
+      "rich/_unicode_data/unicode15-1-0.py",
+      "rich/_unicode_data/unicode16-0-0.py",
+      "rich/_unicode_data/unicode17-0-0.py",
+      "rich/_unicode_data/unicode4-1-0.py",
+      "rich/_unicode_data/unicode5-0-0.py",
+      "rich/_unicode_data/unicode5-1-0.py",
+      "rich/_unicode_data/unicode5-2-0.py",
+      "rich/_unicode_data/unicode6-0-0.py",
+      "rich/_unicode_data/unicode6-1-0.py",
+      "rich/_unicode_data/unicode6-2-0.py",
+      "rich/_unicode_data/unicode6-3-0.py",
+      "rich/_unicode_data/unicode7-0-0.py",
+      "rich/_unicode_data/unicode8-0-0.py",
+      "rich/_unicode_data/unicode9-0-0.py",
+      "rich/cells.py"
+    ],
+    "gold_funcs": [],
+    "test_files": [
+      "tests/test_cells.py",
+      "tests/test_text.py",
+      "tests/test_unicode_data.py"
+    ],
+    "patch_lines": 12870,
+    "problem_len": 1224
+  },
+  {
+    "instance_id": "httpx_3672",
+    "repo": "encode/httpx",
+    "base_commit": "4acf5c2c37714cc63b5cf71b3e284fca83c90311",
+    "gold_files": [
+      "src/ahttpx/_parsers.py",
+      "src/ahttpx/_pool.py",
+      "src/ahttpx/_server.py",
+      "src/httpx/_network.py",
+      "src/httpx/_parsers.py",
+      "src/httpx/_pool.py",
+      "src/httpx/_server.py"
+    ],
+    "gold_funcs": [
+      "__exit__",
+      "__repr__",
+      "_close",
+      "_handler",
+      "_recv_body",
+      "_serve",
+      "close",
+      "host",
+      "is_idle",
+      "wait"
+    ],
+    "test_files": [
+      "tests/test_parsers.py"
+    ],
+    "patch_lines": 258,
+    "problem_len": 243
+  },
+  {
+    "instance_id": "fastapi_14791",
+    "repo": "fastapi/fastapi",
+    "base_commit": "08924400c2c75533685148b029defcf6913f1def",
+    "gold_files": [
+      "fastapi/openapi/utils.py"
+    ],
+    "gold_funcs": [],
+    "test_files": [
+      "tests/test_additional_properties.py",
+      "tests/test_additional_properties_bool.py",
+      "tests/test_additional_responses_custom_model_in_callback.py",
+      "tests/test_additional_responses_default_validationerror.py",
+      "tests/test_annotated.py",
+      "tests/test_application.py",
+      "tests/test_dependency_duplicates.py",
+      "tests/test_enforce_once_required_parameter.py",
+      "tests/test_extra_routes.py",
+      "tests/test_filter_pydantic_sub_model_pv2.py",
+      "tests/test_forms_single_param.py",
+      "tests/test_generate_unique_id_function.py",
+      "tests/test_get_model_definitions_formfeed_escape.py",
+      "tests/test_get_request_body.py",
+      "tests/test_include_router_defaults_overrides.py",
+      "tests/test_infer_param_optionality.py",
+      "tests/test_modules_same_name_body/test_main.py",
+      "tests/test_multi_body_errors.py",
+      "tests/test_multi_query_errors.py",
+      "tests/test_no_schema_split.py",
+      "tests/test_openapi_examples.py",
+      "tests/test_openapi_query_parameter_extension.py",
+      "tests/test_openapi_separate_input_output_schemas.py",
+      "tests/test_param_in_path_and_dependency.py",
+      "tests/test_param_include_in_schema.py",
+      "tests/test_put_no_body.py",
+      "tests/test_regex_deprecated_body.py",
+      "tests/test_regex_deprecated_params.py",
+      "tests/test_repeated_dependency_schema.py"
+    ],
+    "patch_lines": 11,
+    "problem_len": 591
+  },
+  {
+    "instance_id": "fastapi_15800",
+    "repo": "fastapi/fastapi",
+    "base_commit": "f1d750fddad90e2faad6c3cc5c85c7687b787e89",
+    "gold_files": [
+      "docs_src/frontend/tutorial001_py310.py",
+      "docs_src/frontend/tutorial002_py310.py",
+      "docs_src/frontend/tutorial003_py310.py",
+      "docs_src/frontend/tutorial004_py310.py",
+      "docs_src/frontend/tutorial005_py310.py",
+      "docs_src/frontend/tutorial006_py310.py",
+      "fastapi/applications.py",
+      "fastapi/routing.py"
+    ],
+    "gold_funcs": [
+      "APIRouter",
+      "_build_effective_context",
+      "_get_fastapi_scope",
+      "_get_scope_effective_route_context",
+      "_mark_routes_changed",
+      "api_route",
+      "effective_candidates",
+      "route"
+    ],
+    "test_files": [
+      "tests/test_frontend.py"
+    ],
+    "patch_lines": 804,
+    "problem_len": 1236
+  },
+  {
+    "instance_id": "fastapi_15785",
+    "repo": "fastapi/fastapi",
+    "base_commit": "202b2d2f5f331db9102b5dbcef071a9e09bed10e",
+    "gold_files": [
+      "fastapi/openapi/utils.py",
+      "fastapi/routing.py"
+    ],
+    "gold_funcs": [
+      "_IncludedRouter",
+      "_get_api_route_for_openapi",
+      "_iter_routes_with_context",
+      "get_fields_from_routes"
+    ],
+    "test_files": [
+      "tests/test_router_include_context.py"
+    ],
+    "patch_lines": 138,
+    "problem_len": 1263
+  },
+  {
+    "instance_id": "fastapi_14371",
+    "repo": "fastapi/fastapi",
+    "base_commit": "3fe6522aaed4d36d6a38175a4a8137ee0fc62451",
+    "gold_files": [
+      "fastapi/_compat/v2.py",
+      "fastapi/dependencies/utils.py",
+      "fastapi/openapi/utils.py",
+      "fastapi/params.py"
+    ],
+    "gold_funcs": [
+      "_get_multidict_value",
+      "required"
+    ],
+    "test_files": [
+      "tests/test_request_params/test_body/test_list.py",
+      "tests/test_request_params/test_body/test_optional_list.py",
+      "tests/test_request_params/test_body/test_optional_str.py",
+      "tests/test_request_params/test_body/test_required_str.py",
+      "tests/test_request_params/test_cookie/test_optional_str.py",
+      "tests/test_request_params/test_cookie/test_required_str.py",
+      "tests/test_request_params/test_file/test_list.py",
+      "tests/test_request_params/test_file/test_optional.py",
+      "tests/test_request_params/test_file/test_optional_list.py",
+      "tests/test_request_params/test_file/test_required.py",
+      "tests/test_request_params/test_form/test_list.py",
+      "tests/test_request_params/test_form/test_optional_list.py",
+      "tests/test_request_params/test_form/test_optional_str.py",
+      "tests/test_request_params/test_form/test_required_str.py",
+      "tests/test_request_params/test_header/test_list.py",
+      "tests/test_request_params/test_header/test_optional_list.py",
+      "tests/test_request_params/test_header/test_optional_str.py",
+      "tests/test_request_params/test_header/test_required_str.py",
+      "tests/test_request_params/test_path/test_required_str.py",
+      "tests/test_request_params/test_query/test_list.py",
+      "tests/test_request_params/test_query/test_optional_list.py",
+      "tests/test_request_params/test_query/test_optional_str.py",
+      "tests/test_request_params/test_query/test_required_str.py"
+    ],
+    "patch_lines": 168,
+    "problem_len": 397
+  },
+  {
+    "instance_id": "fastapi_14605",
+    "repo": "fastapi/fastapi",
+    "base_commit": "6b53786f626db95a42fd0f66afd360bab161f4b1",
+    "gold_files": [
+      "fastapi/dependencies/utils.py",
+      "fastapi/exceptions.py",
+      "fastapi/openapi/utils.py",
+      "fastapi/params.py",
+      "fastapi/routing.py",
+      "fastapi/temp_pydantic_v1_params.py",
+      "fastapi/utils.py"
+    ],
+    "gold_funcs": [],
+    "test_files": [
+      "tests/benchmarks/test_general_performance.py",
+      "tests/test_compat_params_v1.py",
+      "tests/test_pydantic_v1_deprecation_warnings.py",
+      "tests/test_regex_deprecated_body.py",
+      "tests/test_regex_deprecated_params.py",
+      "tests/test_schema_extra_examples.py",
+      "tests/test_tutorial/test_pydantic_v1_in_v2/test_tutorial002.py",
+      "tests/test_tutorial/test_pydantic_v1_in_v2/test_tutorial003.py",
+      "tests/test_tutorial/test_pydantic_v1_in_v2/test_tutorial004.py",
+      "tests/test_tutorial/test_query_params_str_validations/test_tutorial004.py",
+      "tests/test_tutorial/test_request_form_models/test_tutorial002_pv1.py",
+      "tests/test_tutorial/test_schema_extra_example/test_tutorial001_pv1.py"
+    ],
+    "patch_lines": 197,
+    "problem_len": 242
+  },
+  {
+    "instance_id": "fastapi_15763",
+    "repo": "fastapi/fastapi",
+    "base_commit": "9a9c4ad5d06f5fe8ee6775a5aeaa2f83c854f263",
+    "gold_files": [
+      "fastapi/routing.py"
+    ],
+    "gold_funcs": [],
+    "test_files": [
+      "tests/test_router_include_context.py"
+    ],
+    "patch_lines": 22,
+    "problem_len": 1064
+  },
+  {
+    "instance_id": "fastapi_14583",
+    "repo": "fastapi/fastapi",
+    "base_commit": "6513d4daa16a536d17743de6a292f49bd06388a4",
+    "gold_files": [
+      "fastapi/dependencies/utils.py",
+      "fastapi/routing.py"
+    ],
+    "gold_funcs": [],
+    "test_files": [
+      "tests/benchmarks/test_general_performance.py",
+      "tests/test_compat_params_v1.py",
+      "tests/test_datetime_custom_encoder.py",
+      "tests/test_filter_pydantic_sub_model/app_pv1.py",
+      "tests/test_get_model_definitions_formfeed_escape.py",
+      "tests/test_pydantic_v1_deprecation_warnings.py",
+      "tests/test_pydantic_v1_v2_01.py",
+      "tests/test_pydantic_v1_v2_list.py",
+      "tests/test_pydantic_v1_v2_mixed.py",
+      "tests/test_pydantic_v1_v2_multifile/main.py",
+      "tests/test_pydantic_v1_v2_noneable.py",
+      "tests/test_read_with_orm_mode.py",
+      "tests/test_response_model_as_return_annotation.py",
+      "tests/test_tutorial/test_pydantic_v1_in_v2/test_tutorial002.py",
+      "tests/test_tutorial/test_pydantic_v1_in_v2/test_tutorial003.py",
+      "tests/test_tutorial/test_pydantic_v1_in_v2/test_tutorial004.py",
+      "tests/test_tutorial/test_request_form_models/test_tutorial002_pv1.py",
+      "tests/test_tutorial/test_schema_extra_example/test_tutorial001_pv1.py"
+    ],
+    "patch_lines": 70,
+    "problem_len": 104
+  },
+  {
+    "instance_id": "fastapi_15745",
+    "repo": "fastapi/fastapi",
+    "base_commit": "016ab760faba1813ba235d5582a014a58bd2f417",
+    "gold_files": [
+      "docs_src/path_operation_advanced_configuration/tutorial002_py310.py",
+      "fastapi/applications.py",
+      "fastapi/openapi/utils.py",
+      "fastapi/routing.py"
+    ],
+    "gold_funcs": [
+      "APIRoute",
+      "APIRouter",
+      "__init__",
+      "api_route",
+      "generate_operation_id",
+      "get_fields_from_routes",
+      "get_openapi_operation_metadata",
+      "get_openapi_path",
+      "get_route_handler",
+      "matches",
+      "route",
+      "setup",
+      "websocket"
+    ],
+    "test_files": [
+      "tests/test_custom_route_class.py",
+      "tests/test_router_include_context.py"
+    ],
+    "patch_lines": 1446,
+    "problem_len": 4304
+  },
+  {
+    "instance_id": "fastapi_14297",
+    "repo": "fastapi/fastapi",
+    "base_commit": "3c54a8f07b70cdd40e3d81ea319e9fcccd2481d2",
+    "gold_files": [
+      "fastapi/_compat/v2.py"
+    ],
+    "gold_funcs": [
+      "serialize_sequence_value"
+    ],
+    "test_files": [
+      "tests/test_compat.py",
+      "tests/test_optional_file_list.py"
+    ],
+    "patch_lines": 16,
+    "problem_len": 1219
+  },
+  {
+    "instance_id": "fastapi_14303",
+    "repo": "fastapi/fastapi",
+    "base_commit": "740ec2787b25e59f7aa9e3df1db09d4489c22718",
+    "gold_files": [
+      "fastapi/dependencies/utils.py"
+    ],
+    "gold_funcs": [],
+    "test_files": [
+      "tests/test_forms_single_model.py"
+    ],
+    "patch_lines": 18,
+    "problem_len": 2644
+  },
+  {
+    "instance_id": "fastapi_13537",
+    "repo": "fastapi/fastapi",
+    "base_commit": "3b4b5ab8c819dce27fbaf0aa0a9c74b7f3255ec0",
+    "gold_files": [
+      "fastapi/dependencies/utils.py"
+    ],
+    "gold_funcs": [],
+    "test_files": [
+      "tests/test_form_default.py"
+    ],
+    "patch_lines": 13,
+    "problem_len": 1650
+  },
+  {
+    "instance_id": "fastapi_14953",
+    "repo": "fastapi/fastapi",
+    "base_commit": "d2c17b603d2f986d5f3800d3bf24acba8e1f485b",
+    "gold_files": [
+      "docs_src/json_base64_bytes/tutorial001_py310.py",
+      "fastapi/_compat/v2.py",
+      "fastapi/datastructures.py",
+      "scripts/playwright/json_base64_bytes/image01.py"
+    ],
+    "gold_funcs": [
+      "__get_pydantic_core_schema__",
+      "__get_pydantic_json_schema__"
+    ],
+    "test_files": [
+      "tests/test_request_params/test_file/test_list.py",
+      "tests/test_request_params/test_file/test_optional.py",
+      "tests/test_request_params/test_file/test_optional_list.py",
+      "tests/test_request_params/test_file/test_required.py",
+      "tests/test_tutorial/test_json_base64_bytes/test_tutorial001.py",
+      "tests/test_tutorial/test_request_files/test_tutorial001.py",
+      "tests/test_tutorial/test_request_files/test_tutorial001_02.py",
+      "tests/test_tutorial/test_request_files/test_tutorial001_03.py",
+      "tests/test_tutorial/test_request_files/test_tutorial002.py",
+      "tests/test_tutorial/test_request_files/test_tutorial003.py",
+      "tests/test_tutorial/test_request_forms_and_files/test_tutorial001.py"
+    ],
+    "patch_lines": 135,
+    "problem_len": 1775
+  },
+  {
+    "instance_id": "fastapi_13786",
+    "repo": "fastapi/fastapi",
+    "base_commit": "e2354a0a063f2fcb890ec568f1a98e136a39fd25",
+    "gold_files": [
+      "docs_src/authentication_error_status_code/tutorial001_an.py",
+      "docs_src/authentication_error_status_code/tutorial001_an_py39.py",
+      "docs_src/security/tutorial003.py",
+      "docs_src/security/tutorial003_an.py",
+      "docs_src/security/tutorial003_an_py310.py",
+      "docs_src/security/tutorial003_an_py39.py",
+      "docs_src/security/tutorial003_py310.py",
+      "fastapi/security/api_key.py",
+      "fastapi/security/http.py",
+      "fastapi/security/oauth2.py",
+      "fastapi/security/open_id_connect_url.py"
+    ],
+    "gold_funcs": [
+      "APIKeyBase",
+      "APIKeyCookie",
+      "APIKeyHeader",
+      "OpenIdConnect",
+      "__init__"
+    ],
+    "test_files": [
+      "tests/test_security_api_key_cookie.py",
+      "tests/test_security_api_key_cookie_description.py",
+      "tests/test_security_api_key_header.py",
+      "tests/test_security_api_key_header_description.py",
+      "tests/test_security_api_key_query.py",
+      "tests/test_security_api_key_query_description.py",
+      "tests/test_security_http_base.py",
+      "tests/test_security_http_base_description.py",
+      "tests/test_security_http_basic_optional.py",
+      "tests/test_security_http_basic_realm.py",
+      "tests/test_security_http_basic_realm_description.py",
+      "tests/test_security_http_bearer.py",
+      "tests/test_security_http_bearer_description.py",
+      "tests/test_security_http_digest.py",
+      "tests/test_security_http_digest_description.py",
+      "tests/test_security_oauth2.py",
+      "tests/test_security_openid_connect.py"
+    ],
+    "patch_lines": 512,
+    "problem_len": 5328
+  },
+  {
+    "instance_id": "fastapi_14616",
+    "repo": "fastapi/fastapi",
+    "base_commit": "54f8aeeb9a15e4d5a12401ec5549840966df0087",
+    "gold_files": [
+      "fastapi/dependencies/utils.py"
+    ],
+    "gold_funcs": [
+      "_get_multidict_value"
+    ],
+    "test_files": [
+      "tests/test_json_type.py"
+    ],
+    "patch_lines": 32,
+    "problem_len": 1176
+  },
+  {
+    "instance_id": "fastapi_11194",
+    "repo": "fastapi/fastapi",
+    "base_commit": "a7f2dbe976bf72703376f0cd04487bfc4a849f83",
+    "gold_files": [
+      "fastapi/dependencies/utils.py"
+    ],
+    "gold_funcs": [],
+    "test_files": [
+      "tests/test_file_and_form_order_issue_9116.py"
+    ],
+    "patch_lines": 26,
+    "problem_len": 617
+  },
+  {
+    "instance_id": "requests_6757",
+    "repo": "psf/requests",
+    "base_commit": "0e322af87745eff34caffe4df68456ebc20d9068",
+    "gold_files": [
+      "src/requests/compat.py",
+      "src/requests/utils.py"
+    ],
+    "gold_funcs": [],
+    "test_files": [
+      "tests/test_requests.py"
+    ],
+    "patch_lines": 42,
+    "problem_len": 268
+  },
+  {
+    "instance_id": "requests_6629",
+    "repo": "psf/requests",
+    "base_commit": "7a13c041dbef42f9f3feb14110f02626f6892e9a",
+    "gold_files": [
+      "src/requests/exceptions.py"
+    ],
+    "gold_funcs": [
+      "HTTPError"
+    ],
+    "test_files": [
+      "tests/test_requests.py"
+    ],
+    "patch_lines": 19,
+    "problem_len": 836
+  },
+  {
+    "instance_id": "requests_6644",
+    "repo": "psf/requests",
+    "base_commit": "382fc2c0c6c0ef0874bc65bc1175f97c073e5086",
+    "gold_files": [
+      "src/requests/adapters.py"
+    ],
+    "gold_funcs": [],
+    "test_files": [
+      "tests/test_adapters.py"
+    ],
+    "patch_lines": 12,
+    "problem_len": 295
+  },
+  {
+    "instance_id": "requests_6589",
+    "repo": "psf/requests",
+    "base_commit": "7a13c041dbef42f9f3feb14110f02626f6892e9a",
+    "gold_files": [
+      "src/requests/utils.py"
+    ],
+    "gold_funcs": [],
+    "test_files": [
+      "tests/test_requests.py"
+    ],
+    "patch_lines": 12,
+    "problem_len": 237
+  },
+  {
+    "instance_id": "requests_6592",
+    "repo": "psf/requests",
+    "base_commit": "0b4d494192de489701d3a2e32acef8fb5d3f042e",
+    "gold_files": [
+      "src/requests/status_codes.py"
+    ],
+    "gold_funcs": [],
+    "test_files": [
+      "tests/test_requests.py"
+    ],
+    "patch_lines": 11,
+    "problem_len": 239
+  },
+  {
+    "instance_id": "rich_3180",
+    "repo": "Textualize/rich",
+    "base_commit": "e76f3c3ea78481342e21a7b3328075462ab69c2b",
+    "gold_files": [
+      "rich/_wrap.py",
+      "rich/cells.py"
+    ],
+    "gold_funcs": [],
+    "test_files": [
+      "tests/test_cells.py",
+      "tests/test_text.py"
+    ],
+    "patch_lines": 183,
+    "problem_len": 1189
+  },
+  {
+    "instance_id": "rich_3486",
+    "repo": "Textualize/rich",
+    "base_commit": "d0de442c08df8793c5ff36d9ad322ca5c47fc38c",
+    "gold_files": [
+      "rich/default_styles.py",
+      "rich/syntax.py",
+      "rich/traceback.py"
+    ],
+    "gold_funcs": [
+      "Syntax",
+      "_get_line_numbers_color",
+      "_process_code",
+      "error",
+      "stylize_range"
+    ],
+    "test_files": [
+      "tests/test_traceback.py"
+    ],
+    "patch_lines": 191,
+    "problem_len": 98
+  },
+  {
+    "instance_id": "rich_3777",
+    "repo": "Textualize/rich",
+    "base_commit": "49117ced6648a432d85951f72dce777038f6ce09",
+    "gold_files": [
+      "rich/console.py",
+      "rich/diagnose.py"
+    ],
+    "gold_funcs": [],
+    "test_files": [
+      "tests/test_console.py"
+    ],
+    "patch_lines": 49,
+    "problem_len": 341
+  },
+  {
+    "instance_id": "rich_3468",
+    "repo": "Textualize/rich",
+    "base_commit": "ae15db600976a7999d21653002f338d0761b180c",
+    "gold_files": [
+      "rich/console.py"
+    ],
+    "gold_funcs": [
+      "_check_buffer"
+    ],
+    "test_files": [
+      "tests/test_console.py"
+    ],
+    "patch_lines": 72,
+    "problem_len": 146
+  },
+  {
+    "instance_id": "rich_3782",
+    "repo": "Textualize/rich",
+    "base_commit": "3b70db5a2997de191f7db3e422dbe4da35ca1c95",
+    "gold_files": [
+      "rich/syntax.py"
+    ],
+    "gold_funcs": [
+      "Syntax",
+      "__rich_measure__",
+      "from_path"
+    ],
+    "test_files": [
+      "tests/test_syntax.py"
+    ],
+    "patch_lines": 90,
+    "problem_len": 68
+  },
+  {
+    "instance_id": "rich_3772",
+    "repo": "Textualize/rich",
+    "base_commit": "2809954800af15b4027364cebf82390fe23dc194",
+    "gold_files": [
+      "rich/traceback.py"
+    ],
+    "gold_funcs": [
+      "safe_str"
+    ],
+    "test_files": [
+      "tests/test_traceback.py"
+    ],
+    "patch_lines": 90,
+    "problem_len": 131
+  },
+  {
+    "instance_id": "rich_3296",
+    "repo": "Textualize/rich",
+    "base_commit": "fde5d6eee3b0437eaecdcbf6f8b11aeab3a5d503",
+    "gold_files": [
+      "rich/syntax.py"
+    ],
+    "gold_funcs": [],
+    "test_files": [
+      "tests/test_syntax.py"
+    ],
+    "patch_lines": 13,
+    "problem_len": 818
+  },
+  {
+    "instance_id": "rich_3675",
+    "repo": "Textualize/rich",
+    "base_commit": "edc6b0a39b6df1c0e26d409bb5c5eda7149b2de6",
+    "gold_files": [
+      "rich/console.py",
+      "rich/diagnose.py"
+    ],
+    "gold_funcs": [
+      "decorator"
+    ],
+    "test_files": [
+      "tests/test_console.py"
+    ],
+    "patch_lines": 90,
+    "problem_len": 168
+  },
+  {
+    "instance_id": "rich_3676",
+    "repo": "Textualize/rich",
+    "base_commit": "2b5d648b2c62960deb6439f4204ed8fa6eb3cf7b",
+    "gold_files": [
+      "rich/default_styles.py",
+      "rich/traceback.py"
+    ],
+    "gold_funcs": [
+      "get_locals",
+      "safe_str"
+    ],
+    "test_files": [
+      "tests/test_traceback.py"
+    ],
+    "patch_lines": 79,
+    "problem_len": 42
+  },
+  {
+    "instance_id": "rich_3518",
+    "repo": "Textualize/rich",
+    "base_commit": "5ba9cb56e68dcdf2db50c214d8f1412c8a50761b",
+    "gold_files": [
+      "rich/table.py"
+    ],
+    "gold_funcs": [],
+    "test_files": [
+      "tests/test_table.py"
+    ],
+    "patch_lines": 11,
+    "problem_len": 658
+  },
+  {
+    "instance_id": "rich_3535",
+    "repo": "Textualize/rich",
+    "base_commit": "0f2f51b872d14588de3a65968f5cdde6fb5694a3",
+    "gold_files": [
+      "rich/cells.py",
+      "rich/segment.py"
+    ],
+    "gold_funcs": [],
+    "test_files": [
+      "tests/test_cells.py"
+    ],
+    "patch_lines": 30,
+    "problem_len": 193
+  },
+  {
+    "instance_id": "rich_3521",
+    "repo": "Textualize/rich",
+    "base_commit": "66074922edabeac684434b4d87ee994fb97b0627",
+    "gold_files": [
+      "rich/segment.py"
+    ],
+    "gold_funcs": [
+      "split_cells"
+    ],
+    "test_files": [
+      "tests/test_segment.py"
+    ],
+    "patch_lines": 53,
+    "problem_len": 80
+  },
+  {
+    "instance_id": "rich_3506",
+    "repo": "Textualize/rich",
+    "base_commit": "4101991898ee7a09fe1706daca24af5e1e054862",
+    "gold_files": [
+      "rich/segment.py"
+    ],
+    "gold_funcs": [
+      "_split_cells"
+    ],
+    "test_files": [
+      "tests/test_segment.py"
+    ],
+    "patch_lines": 34,
+    "problem_len": 115
+  },
+  {
+    "instance_id": "rich_3480",
+    "repo": "Textualize/rich",
+    "base_commit": "9ec419154102acce7363e3958bec6c261864d7fb",
+    "gold_files": [
+      "rich/text.py"
+    ],
+    "gold_funcs": [],
+    "test_files": [
+      "tests/test_text.py"
+    ],
+    "patch_lines": 20,
+    "problem_len": 81
+  },
+  {
+    "instance_id": "rich_3472",
+    "repo": "Textualize/rich",
+    "base_commit": "b6f2f7aa5b27f612f391cd28212aff51ad0d42d1",
+    "gold_files": [
+      "rich/pretty.py"
+    ],
+    "gold_funcs": [],
+    "test_files": [
+      "tests/test_pretty.py"
+    ],
+    "patch_lines": 13,
+    "problem_len": 88
+  },
+  {
+    "instance_id": "rich_3454",
+    "repo": "Textualize/rich",
+    "base_commit": "e1e6d745f670ff3df6b8f47377c0a4006cb74066",
+    "gold_files": [
+      "rich/highlighter.py"
+    ],
+    "gold_funcs": [],
+    "test_files": [
+      "tests/test_highlighter.py"
+    ],
+    "patch_lines": 11,
+    "problem_len": 865
+  },
+  {
+    "instance_id": "rich_3471",
+    "repo": "Textualize/rich",
+    "base_commit": "e2a982d5ea747f0deb7f78e8eaa5b4be7d9194cf",
+    "gold_files": [
+      "rich/text.py"
+    ],
+    "gold_funcs": [],
+    "test_files": [
+      "tests/test_text.py"
+    ],
+    "patch_lines": 10,
+    "problem_len": 86
+  },
+  {
+    "instance_id": "rich_3470",
+    "repo": "Textualize/rich",
+    "base_commit": "0ba607dc080c9f102b5ae5346bcdb70d6e9c969d",
+    "gold_files": [
+      "rich/console.py"
+    ],
+    "gold_funcs": [],
+    "test_files": [
+      "tests/test_console.py"
+    ],
+    "patch_lines": 11,
+    "problem_len": 74
+  },
+  {
+    "instance_id": "rich_3469",
+    "repo": "Textualize/rich",
+    "base_commit": "c478588f3c228a4e86741a057c42b452d7bc6bce",
+    "gold_files": [
+      "rich/markdown.py"
+    ],
+    "gold_funcs": [],
+    "test_files": [
+      "tests/test_markdown.py"
+    ],
+    "patch_lines": 11,
+    "problem_len": 75
+  },
+  {
+    "instance_id": "rich_3052",
+    "repo": "Textualize/rich",
+    "base_commit": "7a168a27c5097805b3bafa495f35e3955004ff4a",
+    "gold_files": [
+      "rich/prompt.py"
+    ],
+    "gold_funcs": [
+      "on_validate_error",
+      "process_response"
+    ],
+    "test_files": [
+      "tests/test_prompt.py"
+    ],
+    "patch_lines": 119,
+    "problem_len": 863
+  },
+  {
+    "instance_id": "rich_3278",
+    "repo": "Textualize/rich",
+    "base_commit": "4c5d305bb902ce97011666ada19e48d0b27b49e1",
+    "gold_files": [
+      "rich/ansi.py"
+    ],
+    "gold_funcs": [],
+    "test_files": [
+      "tests/test_ansi.py"
+    ],
+    "patch_lines": 10,
+    "problem_len": 1216
+  },
+  {
+    "instance_id": "rich_2943",
+    "repo": "Textualize/rich",
+    "base_commit": "610fd75c433c3dfcd9c296e8b91363979127b9fa",
+    "gold_files": [
+      "rich/style.py"
+    ],
+    "gold_funcs": [],
+    "test_files": [
+      "tests/test_style.py"
+    ],
+    "patch_lines": 11,
+    "problem_len": 473
+  },
+  {
+    "instance_id": "rich_2725",
+    "repo": "Textualize/rich",
+    "base_commit": "577def22dd83b999c5937cb2bf2ed49600943325",
+    "gold_files": [
+      "rich/table.py"
+    ],
+    "gold_funcs": [],
+    "test_files": [
+      "tests/test_table.py"
+    ],
+    "patch_lines": 24,
+    "problem_len": 1779
+  },
+  {
+    "instance_id": "rich_3105",
+    "repo": "Textualize/rich",
+    "base_commit": "9f620dc50c0008c35e9f8493f198e6e593574a70",
+    "gold_files": [
+      "rich/_export_format.py"
+    ],
+    "gold_funcs": [],
+    "test_files": [
+      "tests/test_console.py"
+    ],
+    "patch_lines": 11,
+    "problem_len": 452
+  },
+  {
+    "instance_id": "rich_3130",
+    "repo": "Textualize/rich",
+    "base_commit": "720800e6930d85ad027b1e9bd0cbb96b5e994ce3",
+    "gold_files": [
+      "rich/markdown.py"
+    ],
+    "gold_funcs": [
+      "ListElement",
+      "__init__",
+      "create",
+      "on_text"
+    ],
+    "test_files": [
+      "tests/test_markdown.py"
+    ],
+    "patch_lines": 31,
+    "problem_len": 878
+  },
+  {
+    "instance_id": "rich_3043",
+    "repo": "Textualize/rich",
+    "base_commit": "8a616de8e25db3c93abaaa220c493d80878de69d",
+    "gold_files": [
+      "rich/_export_format.py"
+    ],
+    "gold_funcs": [],
+    "test_files": [
+      "tests/test_console.py"
+    ],
+    "patch_lines": 17,
+    "problem_len": 286
+  },
+  {
+    "instance_id": "rich_3067",
+    "repo": "Textualize/rich",
+    "base_commit": "1ad6f73a4d1d3b40ac3f879feccfaad66412bd1d",
+    "gold_files": [
+      "rich/highlighter.py"
+    ],
+    "gold_funcs": [],
+    "test_files": [
+      "tests/test_highlighter.py"
+    ],
+    "patch_lines": 11,
+    "problem_len": 584
+  },
+  {
+    "instance_id": "rich_3006",
+    "repo": "Textualize/rich",
+    "base_commit": "0c8bb032ad3b54a32fdb8a43f5ab457c8cd6dcb1",
+    "gold_files": [
+      "rich/repr.py"
+    ],
+    "gold_funcs": [],
+    "test_files": [
+      "tests/test_repr.py"
+    ],
+    "patch_lines": 11,
+    "problem_len": 677
+  },
+  {
+    "instance_id": "rich_3064",
+    "repo": "Textualize/rich",
+    "base_commit": "01b85ac116c4635b6ddb8b488be8254be6df2a84",
+    "gold_files": [
+      "rich/markdown.py"
+    ],
+    "gold_funcs": [],
+    "test_files": [
+      "tests/test_markdown.py"
+    ],
+    "patch_lines": 26,
+    "problem_len": 76
+  },
+  {
+    "instance_id": "rich_3063",
+    "repo": "Textualize/rich",
+    "base_commit": "368e8ad77c95a6bef8f9d332039091d1417296bc",
+    "gold_files": [
+      "rich/markup.py"
+    ],
+    "gold_funcs": [],
+    "test_files": [
+      "tests/test_markup.py"
+    ],
+    "patch_lines": 20,
+    "problem_len": 85
+  },
+  {
+    "instance_id": "rich_3061",
+    "repo": "Textualize/rich",
+    "base_commit": "aca9467ec6a482b3bed1ba7d2e3de72271c5f817",
+    "gold_files": [
+      "rich/text.py"
+    ],
+    "gold_funcs": [
+      "Text",
+      "__rich_console__",
+      "highlight_regex"
+    ],
+    "test_files": [
+      "tests/test_panel.py",
+      "tests/test_text.py"
+    ],
+    "patch_lines": 191,
+    "problem_len": 411
+  }
+]

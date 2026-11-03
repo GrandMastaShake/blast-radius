@@ -1,0 +1,13 @@
+# competition data and repository clones never leave this machine
+data/private/
+
+# the paper itself is submitted as a Kaggle Writeup, not published here
+PAPER.md
+PAPER_clean.md
+PLAN.md
+NOTES.md
+SUBMISSION_NOTES.md
+drafts/
+
+__pycache__/
+*.pyc

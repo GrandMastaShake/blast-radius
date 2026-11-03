@@ -1,0 +1,100 @@
+{
+  "n_tasks": 129,
+  "func_evaluable_tasks": 107,
+  "gold_in_graph_rate": 0.9626168224299065,
+  "node_map_coverage_mean": 0.6352325581395348,
+  "func_level_evaluable": {
+    "M1_lexical_bm25_nodes": {
+      "recall@1": 0.1308,
+      "recall@5": 0.2617,
+      "recall@10": 0.3738,
+      "recall@20": 0.4766,
+      "mrr": 0.2168,
+      "n": 107
+    },
+    "M2_emb_expansion": {
+      "recall@1": 0.0654,
+      "recall@5": 0.243,
+      "recall@10": 0.3551,
+      "recall@20": 0.4112,
+      "mrr": 0.1378,
+      "n": 107
+    },
+    "M3_rrf_lexical_emb": {
+      "recall@1": 0.1028,
+      "recall@5": 0.271,
+      "recall@10": 0.3738,
+      "recall@20": 0.4019,
+      "mrr": 0.1912,
+      "n": 107
+    },
+    "M4_hybrid_graph": {
+      "recall@1": 0.1776,
+      "recall@5": 0.3084,
+      "recall@10": 0.3738,
+      "recall@20": 0.5327,
+      "mrr": 0.2566,
+      "n": 107
+    },
+    "M8_2stage_lex_then_graph": {
+      "recall@1": 0.1121,
+      "recall@5": 0.271,
+      "recall@10": 0.3832,
+      "recall@20": 0.4766,
+      "mrr": 0.1895,
+      "n": 107
+    },
+    "M9_2stage_lex_then_graph_emb": {
+      "recall@1": 0.0654,
+      "recall@5": 0.271,
+      "recall@10": 0.3832,
+      "recall@20": 0.4393,
+      "mrr": 0.1591,
+      "n": 107
+    }
+  },
+  "file_level_all": {
+    "M5_bm25_snapshot_files": {
+      "recall@1": 0.2248,
+      "recall@5": 0.4264,
+      "recall@10": 0.5581,
+      "recall@20": 0.6899,
+      "mrr": 0.3203,
+      "n": 129
+    },
+    "M6_bm25_filenames": {
+      "recall@1": 0.1318,
+      "recall@5": 0.2791,
+      "recall@10": 0.3566,
+      "recall@20": 0.5039,
+      "mrr": 0.2054,
+      "n": 129
+    },
+    "M7_fusion_bm25_nodes": {
+      "recall@1": 0.1705,
+      "recall@5": 0.3953,
+      "recall@10": 0.5659,
+      "recall@20": 0.6977,
+      "mrr": 0.2893,
+      "n": 129
+    }
+  },
+  "per_repo_file_recall20": {
+    "fastapi": {
+      "M5_bm25_snapshot_files": 0.627,
+      "M7_fusion_bm25_nodes": 0.642
+    },
+    "requests": {
+      "M5_bm25_snapshot_files": 1.0,
+      "M7_fusion_bm25_nodes": 1.0
+    },
+    "rich": {
+      "M5_bm25_snapshot_files": 0.688,
+      "M7_fusion_bm25_nodes": 0.688
+    },
+    "httpx": {
+      "M5_bm25_snapshot_files": 1.0,
+      "M7_fusion_bm25_nodes": 1.0
+    }
+  }
+}

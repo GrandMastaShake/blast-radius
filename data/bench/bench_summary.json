@@ -1,0 +1,79 @@
+{
+ "n_tasks": 129,
+ "methods": {
+  "keyword": {
+   "recall@3": 0.4129,
+   "recall@3_n": 128,
+   "recall@8": 0.6842,
+   "recall@8_n": 128,
+   "full@8": 0.6016,
+   "full@8_n": 128,
+   "ripple@8": 0.3959,
+   "ripple@8_n": 37
+  },
+  "bm25": {
+   "recall@3": 0.3688,
+   "recall@3_n": 128,
+   "recall@8": 0.5256,
+   "recall@8_n": 128,
+   "full@8": 0.4688,
+   "full@8_n": 128,
+   "ripple@8": 0.3275,
+   "ripple@8_n": 37
+  },
+  "blast": {
+   "recall@3": 0.4369,
+   "recall@3_n": 128,
+   "recall@8": 0.5442,
+   "recall@8_n": 128,
+   "full@8": 0.4531,
+   "full@8_n": 128,
+   "ripple@8": 0.2357,
+   "ripple@8_n": 37
+  },
+  "blast_no_twin": {
+   "recall@3": 0.4369,
+   "recall@3_n": 128,
+   "recall@8": 0.5442,
+   "recall@8_n": 128,
+   "full@8": 0.4531,
+   "full@8_n": 128,
+   "ripple@8": 0.2357,
+   "ripple@8_n": 37
+  },
+  "blast_no_docs": {
+   "recall@3": 0.4378,
+   "recall@3_n": 128,
+   "recall@8": 0.5524,
+   "recall@8_n": 128,
+   "full@8": 0.4609,
+   "full@8_n": 128,
+   "ripple@8": 0.263,
+   "ripple@8_n": 37
+  },
+  "blast_no_calls": {
+   "recall@3": 0.4039,
+   "recall@3_n": 128,
+   "recall@8": 0.5177,
+   "recall@8_n": 128,
+   "full@8": 0.4375,
+   "full@8_n": 128,
+   "ripple@8": 0.2177,
+   "ripple@8_n": 37
+  },
+  "blast_no_async": {
+   "recall@3": 0.4252,
+   "recall@3_n": 128,
+   "recall@8": 0.5803,
+   "recall@8_n": 128,
+   "full@8": 0.4922,
+   "full@8_n": 128,
+   "ripple@8": 0.2205,
+   "ripple@8_n": 37
+  }
+ },
+ "no_seed_tasks": 18,
+ "tasks_with_new_files": 11,
+ "median_build_s": 5.015,
+ "median_walk_s": 0.0054
+}
