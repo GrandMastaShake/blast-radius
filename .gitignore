@@ -4,6 +4,8 @@ data/private/
 # the paper itself is submitted as a Kaggle Writeup, not published here
 PAPER.md
 PAPER_clean.md
+PAPER_gate.md
+PAPER_gate_clean.md
 PLAN.md
 NOTES.md
 SUBMISSION_NOTES.md

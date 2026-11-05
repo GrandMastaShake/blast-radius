@@ -1,0 +1,14 @@
+tasks 129  errors {}
+edited symbols 407, found in the shipped graph 371, missing and async 36, tasks with no edited symbol in the graph 4
+
+| Ranking of test files | Recall@1 | Recall@3 | Recall@5 | Any target in top 5 |
+|---|---|---|---|---|
+| shipped graph, calls edges backwards | 22.7 | 24.0 | 27.5 | 30.2 |
+| shipped embeddings, cosine to test nodes | 12.0 | 20.6 | 29.8 | 34.1 |
+| our graph from the snapshot, full walk | 38.1 | 47.5 | 48.4 | 54.3 |
+
+embedding cosine spread (p10/p50/p90) on the first tasks: ['0.375/0.550/0.657', '0.417/0.843/0.946', '0.429/0.838/0.947', '0.413/0.862/0.976', '0.434/0.828/0.947']
+fastapi: n=67 shipped r5=9.1 embedding r5=7.5 ours r5=12.7 edited found 230/266
+httpx: n=1 shipped r5=0.0 embedding r5=0.0 ours r5=100.0 edited found 16/16
+requests: n=13 shipped r5=61.5 embedding r5=84.6 ours r5=92.3 edited found 15/15
+rich: n=48 shipped r5=44.4 embedding r5=46.5 ours r5=85.4 edited found 110/110

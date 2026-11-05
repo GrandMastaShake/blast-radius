@@ -1,0 +1,35 @@
+{
+ "n_tasks": 129,
+ "errors": {},
+ "methods": {
+  "shipped": {
+   "recall@1": 0.2267,
+   "recall@3": 0.2403,
+   "recall@5": 0.2749,
+   "hit@1": 0.2481,
+   "hit@3": 0.2713,
+   "hit@5": 0.3023
+  },
+  "embedding": {
+   "recall@1": 0.1202,
+   "recall@3": 0.2061,
+   "recall@5": 0.2975,
+   "hit@1": 0.124,
+   "hit@3": 0.2248,
+   "hit@5": 0.3411
+  },
+  "ours": {
+   "recall@1": 0.3813,
+   "recall@3": 0.4751,
+   "recall@5": 0.4844,
+   "hit@1": 0.4341,
+   "hit@3": 0.5271,
+   "hit@5": 0.5426
+  }
+ },
+ "edited_symbols": 407,
+ "edited_symbols_found_in_shipped": 371,
+ "edited_symbols_missing_async": 36,
+ "tasks_no_symbol_found": 4,
+ "source": "Kaggle CPU notebook edit-gate-shipped.ipynb, run of 2026-11-05 on the competition mount (graphs/ and embeddings/ hold 127 commit-named files; snapshots/ 129)"
+}

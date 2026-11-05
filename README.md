@@ -1,8 +1,35 @@
 # Blast Radius
 
-Code and data behind *Blast Radius* (Alexander Smith, Gemma 4 Developer Agent Paper Track, Kaggle, November 2026): a ripple walk over a code graph rebuilt from a repository checkout, meant to predict every file a bug fix will touch, and the offline benchmark on which it lost to a keyword ranking of the issue's words.
+Code and data behind two Gemma 4 Developer Agent Paper Track entries by Alexander Smith (Kaggle, November 2026): *The Edit Gate*, a code graph walked backwards from an edit to the tests it put at risk, and *Blast Radius*, the forward walk from an issue to the files a fix will touch, which lost to a keyword ranking of the issue's words. The Blast Radius sections follow the Edit Gate section below.
 
 The paper is a Kaggle Writeup (link to be added once submitted). This repository is here so every number in it can be checked.
+
+## The Edit Gate (added 5 November 2026)
+
+The same graph walked backwards: from an edit to the test files it put at risk. `scripts/edit_gate.py` takes a unified diff (or a symbol name) and a checkout, maps the hunks onto the functions, methods and classes they touch, walks to the test files that call them, import them, or import a docs example that uses them, and prints a verdict (ALLOW, WARN with at most five test files to run, ASK) with a reason per line. Standard library only; a median 5 s graph build, then milliseconds per edit.
+
+Scored on the 129 public tasks against the test files each task's `test_patch` touches (the files the competition runs in Phase 2), percent. New test files count as misses; 32 tasks have only new ones.
+
+| Ranking of test files | R@1 | R@3 | R@5 | Any in top 5 | R@5, existing targets | Files named |
+|---|---|---|---|---|---|---|
+| Naming (tests/test_<stem>.py) | 35.4 | 37.7 | 37.8 | 41.9 | 50.5 | 2.2 |
+| Grep (tests mentioning the symbol) | 22.3 | 29.9 | 31.9 | 37.2 | 43.1 | 2.1 |
+| Walk, calls edges only, no async (shipped-like) | 28.9 | 35.5 | 35.8 | 40.3 | 47.9 | 2.6 |
+| **The gate** (all edges) | **38.1** | **47.5** | **48.4** | **54.3** | **65.2** | 3.5 |
+| Shipped graph, call edges (Kaggle run) | 22.7 | 24.0 | 27.5 | 30.2 | | |
+| Shipped embeddings, cosine to test nodes (Kaggle run) | 12.0 | 20.6 | 29.8 | 34.1 | | |
+| Run everything | 100 | 100 | 100 | 100 | 100 | 395 |
+
+By repository (any Phase 2 file in the top five): rich 91.7, requests 92.3, fastapi 19.4. In fastapi 78 percent of the existing Phase 2 test files have no static link to the edited symbols: the tests drive the app through `TestClient`, not by calling the code. A near-miss decoy edit (same name elsewhere, or the closest sibling) gets a Phase 2 file in its top five 50.4 percent of the time against 54.3 for the real edit, so the gate selects tests; it does not detect wrong edits. The shipped graph holds 371 of the 407 gold-edited symbols; the 36 it misses are all `async def`.
+
+| Path | What |
+|---|---|
+| `scripts/edit_gate.py` | The gate: diff to symbols, reverse walk, verdict. CLI: `python -I edit_gate.py --repo <checkout> --patch <diff>` or `--symbol <name>`. |
+| `scripts/bench_gate.py` | The benchmark: naming and grep baselines, the shipped-like and no-async ablations, near-miss decoys, per-target link classes; one git checkout per task. |
+| `scripts/report_gate.py` | Prints the paper's tables from `gate_per_task.csv`. |
+| `scripts/shipped_gate.py` | The same study on the competition's own `graphs/`, `embeddings/` and `snapshots/` (runs in the Kaggle notebook; `make_shipped_fixture.py` builds a local fixture in that format). |
+| `scripts/make_gate_notebook.py` | Builds `notebook/edit-gate-shipped.ipynb`, the public CPU notebook. |
+| `data/gate/` | `gate_per_task.csv`, `gate_summary.json`, `report.md` (local run of 5 November 2026); `shipped_summary.json`, `shipped_log.csv`, `shipped_by_repo.txt` (the Kaggle run of the same day). |
 
 ## The result in one table
 
