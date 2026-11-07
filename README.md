@@ -22,6 +22,8 @@ Scored on the 129 public tasks against the test files each task's `test_patch` t
 
 By repository (any Phase 2 file in the top five): rich 91.7, requests 92.3, fastapi 19.4. In fastapi 78 percent of the existing Phase 2 test files have no static link to the edited symbols: the tests drive the app through `TestClient`, not by calling the code. A near-miss decoy edit (same name elsewhere, or the closest sibling) gets a Phase 2 file in its top five 50.4 percent of the time against 54.3 for the real edit, so the gate selects tests; it does not detect wrong edits. The shipped graph holds 371 of the 407 gold-edited symbols; the 36 it misses are all `async def`.
 
+The shipped-graph numbers come from the public Kaggle notebook [Edit Gate: shipped code graphs and embeddings](https://www.kaggle.com/code/grandmastashake/edit-gate-shipped-code-graphs-and-embeddings) (CPU, competition data attached, about 13 minutes). Its version 1 reproduces `data/gate/shipped_summary.json` exactly.
+
 | Path | What |
 |---|---|
 | `scripts/edit_gate.py` | The gate: diff to symbols, reverse walk, verdict. CLI: `python -I edit_gate.py --repo <checkout> --patch <diff>` or `--symbol <name>`. |
