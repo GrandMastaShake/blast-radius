@@ -4,6 +4,8 @@ Code and data behind two Gemma 4 Developer Agent Paper Track entries by Alexande
 
 The paper is a Kaggle Writeup (link to be added once submitted). This repository is here so every number in it can be checked.
 
+After the competition closed: [docs/LESSONS.md](docs/LESSONS.md) sets out what the three winning papers and the final boards taught us, next to what our own agent and papers found (10 December 2026).
+
 ## The Edit Gate (added 5 November 2026)
 
 The same graph walked backwards: from an edit to the test files it put at risk. `scripts/edit_gate.py` takes a unified diff (or a symbol name) and a checkout, maps the hunks onto the functions, methods and classes they touch, walks to the test files that call them, import them, or import a docs example that uses them, and prints a verdict (ALLOW, WARN with at most five test files to run, ASK) with a reason per line. Standard library only; a median 5 s graph build, then milliseconds per edit.
